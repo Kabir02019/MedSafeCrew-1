@@ -1,0 +1,168 @@
+ Build Me a CrewAI Backend for MedSafe AI
+I have a frontend built in React+Tailwind from Lovable that sends a POST request to the /run endpoint with a list of medications and allergies. I now want you to build the full backend in Python with FastAPI and CrewAI, meeting the following detailed requirements:
+
+✅ Assignment Requirements
+Controller Agent that orchestrates all workflow stages
+
+At least 2 specialized agents (we’ll use 6 for realism)
+
+At least 3 built-in tools
+
+At least 1 custom tool
+
+Workflow must include:
+
+Memory context
+
+Error handling
+
+Tool integration
+
+Report generation
+
+Feedback loop
+
+Must connect to a frontend via /run endpoint
+
+Should be realistic enough for medical + insurance + pharmacy use cases
+
+💊 Project Name: MedSafe AI – Medication & Insurance Safety System
+This system takes a user’s medication list and:
+
+Detects harmful drug interactions
+
+Recommends safer alternatives
+
+Filters suggestions based on allergies
+
+Checks insurance coverage (formulary match, prior auth)
+
+Estimates monthly out-of-pocket cost
+
+Generates a human-readable + technical report
+
+🧱 Backend Structure
+Please use this folder structure:
+
+graphql
+Copy
+Edit
+/MedSafeAI
+  |- main.py                     # FastAPI app
+  |- agents/
+      |- orchestrator.py
+      |- interaction_scanner.py
+      |- alt_drug_recommender.py
+      |- patient_safety_checker.py
+      |- coverage_checker.py
+      |- cost_estimator.py
+      |- report_generator.py
+  |- tools/
+      |- drug_info.py
+      |- interaction_graph.py     # Custom tool
+      |- allergy_filter.py
+      |- cost_calculator.py
+      |- formulary_lookup.py
+      |- formatter.py
+  |- models/
+      |- input.py                 # Pydantic model: meds, allergies
+  |- utils/
+      |- memory.py
+  |- requirements.txt
+⚙️ FastAPI Endpoint
+Create:
+
+python
+Copy
+Edit
+POST /run
+Request JSON:
+{
+  "medications": ["Lipitor", "Metformin", "Warfarin"],
+  "allergies": ["penicillin"]
+}
+
+Response JSON:
+{
+  "status": "complete",
+  "report": "<formatted patient-readable report text>",
+  "techReport": "<full breakdown including interactions, costs, etc.>"
+}
+🤖 Agents (use CrewAI)
+MedSafeOrchestratorAgent (controller)
+
+InteractionScannerAgent
+
+AltDrugRecommenderAgent
+
+PatientSafetyCheckerAgent
+
+CoverageCheckerAgent
+
+CostEstimatorAgent
+
+ReportGeneratorAgent
+
+🛠️ Built-In Tools
+DrugInfoAPI – gets drug data and categories (simulate with JSON or open API)
+
+AllergyFilterTool – removes unsafe options based on allergies
+
+FormatterTool – makes readable report for humans
+
+🛠️ Custom Tool
+DrugInteractionGraphTool – visualize and simulate pairwise interaction risk using basic graph data (not actual rendering, but internal logic)
+
+📚 Memory
+Use a simple in-memory dict in utils/memory.py to:
+
+Store intermediate agent results
+
+Provide shared context across agents
+
+Log tasks for debugging
+
+🚀 Instructions
+Add requirements.txt with:
+
+nginx
+Copy
+Edit
+fastapi
+uvicorn
+pydantic
+crewai
+Expose the FastAPI server on port 8000 in Replit.
+
+Enable CORS so my frontend at http://localhost:5173 or https://*.replit.app can connect.
+
+✅ Deliverables
+Fully running backend API
+
+Accepts medication/allergy input
+
+Calls all CrewAI agents in order
+
+Returns final report
+
+Production-ready FastAPI with main.py
+
+Simulated drug data (for now – fake responses OK)
+
+🧠 This is for a university assignment on agentic AI systems. Please ensure:
+
+Agent interactions are cleanly orchestrated
+
+Decision-making logic is present
+
+Error handling is implemented
+
+Code is readable and documented
+
+Let me know if you'd like to provide:
+
+Sample JSON input
+
+Frontend integration logic
+
+A zipped backend folder
