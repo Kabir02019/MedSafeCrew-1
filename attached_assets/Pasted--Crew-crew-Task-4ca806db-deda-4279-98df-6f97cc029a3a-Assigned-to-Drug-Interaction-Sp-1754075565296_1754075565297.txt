@@ -1,0 +1,1041 @@
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInteractionGraphTool (1)
+│   ├── 🔧 Used DrugInfoAPI (1)
+│   ├── 🔧 Used DrugInfoAPI (2)
+│   ├── 🔧 Used DrugInfoAPI (3)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (516.51ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (14.30ms)
+│   │   ├── ✅ Entity Memory Memory Saved (293.80ms)
+│   │   ├── ✅ Entity Memory Memory Saved (281.59ms)
+│   │   └── ✅ Entity Memory Memory Saved (205.94ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.32ms)
+│           ├── ✅ Short Term Memory (212.77ms)
+│           └── ✅ Entity Memory (453.31ms)
+├── 📋 Task: b6f63ff9-3db7-4ae2-a5a4-6b87db137be8
+│   Assigned to: Alternative Medication Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInfoAPI (4)
+│   ├── 🔧 Used DrugInfoAPI (5)
+│   ├── 🔧 Used DrugInfoAPI (6)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (405.57ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (74.75ms)
+│   │   ├── ✅ Entity Memory Memory Saved (393.20ms)
+│   │   ├── ✅ Entity Memory Memory Saved (327.01ms)
+│   │   ├── ✅ Entity Memory Memory Saved (254.91ms)
+│   │   ├── ✅ Entity Memory Memory Saved (287.99ms)
+│   │   ├── ✅ Entity Memory Memory Saved (280.84ms)
+│   │   ├── ✅ Entity Memory Memory Saved (1217.18ms)
+│   │   └── ✅ Entity Memory Memory Saved (522.64ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.26ms)
+│           ├── ✅ Short Term Memory (306.51ms)
+│           └── ✅ Entity Memory (326.82ms)
+├── 📋 Task: f3db6d67-6b03-4b94-9fdf-da09bd82ca73
+│   Assigned to: Patient Safety Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used AllergyFilterTool (1)
+│   ├── 🔧 Used AllergyFilterTool (2)
+│   ├── 🔧 Used AllergyFilterTool (3)
+│   ├── 🔧 Used AllergyFilterTool (4)
+│   ├── 🔧 Used AllergyFilterTool (5)
+│   ├── 🔧 Used AllergyFilterTool (6)
+│   ├── 🔧 Used AllergyFilterTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (404.97ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (90.70ms)
+│   │   ├── ✅ Entity Memory Memory Saved (294.97ms)
+│   │   ├── ✅ Entity Memory Memory Saved (305.62ms)
+│   │   ├── ✅ Entity Memory Memory Saved (242.10ms)
+│   │   ├── ✅ Entity Memory Memory Saved (249.66ms)
+│   │   ├── ✅ Entity Memory Memory Saved (225.59ms)
+│   │   ├── ✅ Entity Memory Memory Saved (240.44ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.00ms)
+│   │   └── ✅ Entity Memory Memory Saved (305.56ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.31ms)
+│           ├── ✅ Short Term Memory (264.88ms)
+│           └── ✅ Entity Memory (215.66ms)
+├── 📋 Task: 2125fced-f046-4bb7-806a-507ad6ff344d
+│   Assigned to: Insurance Coverage Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used FormularyLookupTool (1)
+│   ├── 🔧 Used FormularyLookupTool (2)
+│   ├── 🔧 Used FormularyLookupTool (3)
+│   ├── 🔧 Used FormularyLookupTool (4)
+│   ├── 🔧 Used FormularyLookupTool (5)
+│   ├── 🔧 Used FormularyLookupTool (6)
+│   ├── 🔧 Used FormularyLookupTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.04ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (105.67ms)
+│   │   ├── ✅ Entity Memory Memory Saved (334.42ms)
+│   │   ├── ✅ Entity Memory Memory Saved (209.95ms)
+│   │   ├── ✅ Entity Memory Memory Saved (265.32ms)
+│   │   ├── ✅ Entity Memory Memory Saved (399.60ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.03ms)
+│   │   ├── ✅ Entity Memory Memory Saved (412.38ms)
+│   │   └── ✅ Entity Memory Memory Saved (201.04ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.21ms)
+│           ├── ✅ Short Term Memory (223.96ms)
+│           └── ✅ Entity Memory (189.71ms)
+├── 📋 Task: 3961bb01-5cb4-4495-8535-003ed90a3b47
+│   Assigned to: Medication Cost Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Failed CostCalculatorTool (3)
+│   ├── 🔧 Used CostCalculatorTool (4)
+│   ├── 🔧 Used CostCalculatorTool (5)
+│   ├── 🔧 Used CostCalculatorTool (6)
+│   ├── 🔧 Used CostCalculatorTool (7)
+│   ├── 🔧 Used CostCalculatorTool (8)
+│   ├── 🔧 Used CostCalculatorTool (9)
+│   ├── 🔧 Used CostCalculatorTool (10)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.95ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (13.58ms)
+│   │   ├── ✅ Entity Memory Memory Saved (197.31ms)
+│   │   ├── ✅ Entity Memory Memory Saved (487.05ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.41ms)
+│   │   ├── ✅ Entity Memory Memory Saved (320.89ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.72ms)
+│   │   ├── ✅ Entity Memory Memory Saved (359.99ms)
+│   │   └── ✅ Entity Memory Memory Saved (264.52ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.27ms)
+│           ├── ✅ Short Term Memory (213.58ms)
+│           └── ✅ Entity Memory (292.76ms)
+└── 📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+    Status: Executing Task...
+    ├── 🔧 Used FormatterTool (1)
+    └── 🔧 Used FormatterTool (2)
+╭──────────────────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Agent: Medical Report Specialist                                                                                        │
+│                                                                                                                          │
+│  Thought: Thought: Now, I will generate the technical report for healthcare providers using the same medication          │
+│  analysis data.                                                                                                          │
+│                                                                                                                          │
+│  Using Tool: FormatterTool                                                                                               │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────── Tool Input ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  "{\"data\": {\"description\": {\"technical_report\": \"**Comprehensive Medication Analysis for Healthcare Providers**\  │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────── Tool Output ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  ================================================================================                                        │
+│                           TECHNICAL MEDICATION ANALYSIS                                                                  │
+│  Generated: 2025-08-01T19:09:47.062345                                                                                   │
+│  ================================================================================                                        │
+│                                                                                                                          │
+│  EXECUTIVE SUMMARY                                                                                                       │
+│  ====================                                                                                                    │
+│  Medications: 0                                                                                                          │
+│  Interactions: 0                                                                                                         │
+│  High Risk: 0                                                                                                            │
+│  Moderate Risk: 0                                                                                                        │
+│  Overall Risk: LOW - Routine monitoring appropriate                                                                      │
+│                                                                                                                          │
+│  CLINICAL DECISION SUPPORT                                                                                               │
+│  ==============================                                                                                          │
+│  ROUTINE ACTIONS:                                                                                                        │
+│  1. Continue current medication regimen                                                                                  │
+│  2. Standard monitoring protocols                                                                                        │
+│  3. Consider optimization opportunities                                                                                  │
+│                                                                                                                          │
+│  FOLLOW-UP RECOMMENDATIONS:                                                                                              │
+│  • Review in 30 days if changes made                                                                                     │
+│  • Monitor for adverse effects                                                                                           │
+│  • Patient education on drug interactions                                                                                │
+│                                                                                                                          │
+│  TECHNICAL DISCLAIMER:                                                                                                   │
+│  This analysis is generated by MedSafe AI using current drug interaction databases                                       │
+│  and formulary information. Clinical judgment should always supersede algorithmic                                        │
+│  recommendations. Verify all drug interactions and coverage information with                                             │
+│  current clinical references and payer policies.                                                                         │
+│                                                                                                                          │
+│  System: MedSafe AI v1.0 | Database Version: Current                                                                     │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+19:09:47 - LiteLLM:INFO: utils.py:3224 - 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+INFO:LiteLLM:
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInteractionGraphTool (1)
+│   ├── 🔧 Used DrugInfoAPI (1)
+│   ├── 🔧 Used DrugInfoAPI (2)
+│   ├── 🔧 Used DrugInfoAPI (3)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (516.51ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (14.30ms)
+│   │   ├── ✅ Entity Memory Memory Saved (293.80ms)
+│   │   ├── ✅ Entity Memory Memory Saved (281.59ms)
+│   │   └── ✅ Entity Memory Memory Saved (205.94ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.32ms)
+│           ├── ✅ Short Term Memory (212.77ms)
+│           └── ✅ Entity Memory (453.31ms)
+├── 📋 Task: b6f63ff9-3db7-4ae2-a5a4-6b87db137be8
+│   Assigned to: Alternative Medication Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInfoAPI (4)
+│   ├── 🔧 Used DrugInfoAPI (5)
+│   ├── 🔧 Used DrugInfoAPI (6)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (405.57ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (74.75ms)
+│   │   ├── ✅ Entity Memory Memory Saved (393.20ms)
+│   │   ├── ✅ Entity Memory Memory Saved (327.01ms)
+│   │   ├── ✅ Entity Memory Memory Saved (254.91ms)
+│   │   ├── ✅ Entity Memory Memory Saved (287.99ms)
+│   │   ├── ✅ Entity Memory Memory Saved (280.84ms)
+│   │   ├── ✅ Entity Memory Memory Saved (1217.18ms)
+│   │   └── ✅ Entity Memory Memory Saved (522.64ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.26ms)
+│           ├── ✅ Short Term Memory (306.51ms)
+│           └── ✅ Entity Memory (326.82ms)
+├── 📋 Task: f3db6d67-6b03-4b94-9fdf-da09bd82ca73
+│   Assigned to: Patient Safety Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used AllergyFilterTool (1)
+│   ├── 🔧 Used AllergyFilterTool (2)
+│   ├── 🔧 Used AllergyFilterTool (3)
+│   ├── 🔧 Used AllergyFilterTool (4)
+│   ├── 🔧 Used AllergyFilterTool (5)
+│   ├── 🔧 Used AllergyFilterTool (6)
+│   ├── 🔧 Used AllergyFilterTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (404.97ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (90.70ms)
+│   │   ├── ✅ Entity Memory Memory Saved (294.97ms)
+│   │   ├── ✅ Entity Memory Memory Saved (305.62ms)
+│   │   ├── ✅ Entity Memory Memory Saved (242.10ms)
+│   │   ├── ✅ Entity Memory Memory Saved (249.66ms)
+│   │   ├── ✅ Entity Memory Memory Saved (225.59ms)
+│   │   ├── ✅ Entity Memory Memory Saved (240.44ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.00ms)
+│   │   └── ✅ Entity Memory Memory Saved (305.56ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.31ms)
+│           ├── ✅ Short Term Memory (264.88ms)
+│           └── ✅ Entity Memory (215.66ms)
+├── 📋 Task: 2125fced-f046-4bb7-806a-507ad6ff344d
+│   Assigned to: Insurance Coverage Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used FormularyLookupTool (1)
+│   ├── 🔧 Used FormularyLookupTool (2)
+│   ├── 🔧 Used FormularyLookupTool (3)
+│   ├── 🔧 Used FormularyLookupTool (4)
+│   ├── 🔧 Used FormularyLookupTool (5)
+│   ├── 🔧 Used FormularyLookupTool (6)
+│   ├── 🔧 Used FormularyLookupTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.04ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (105.67ms)
+│   │   ├── ✅ Entity Memory Memory Saved (334.42ms)
+│   │   ├── ✅ Entity Memory Memory Saved (209.95ms)
+│   │   ├── ✅ Entity Memory Memory Saved (265.32ms)
+│   │   ├── ✅ Entity Memory Memory Saved (399.60ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.03ms)
+│   │   ├── ✅ Entity Memory Memory Saved (412.38ms)
+│   │   └── ✅ Entity Memory Memory Saved (201.04ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.21ms)
+│           ├── ✅ Short Term Memory (223.96ms)
+│           └── ✅ Entity Memory (189.71ms)
+├── 📋 Task: 3961bb01-5cb4-4495-8535-003ed90a3b47
+│   Assigned to: Medication Cost Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Failed CostCalculatorTool (3)
+│   ├── 🔧 Used CostCalculatorTool (4)
+│   ├── 🔧 Used CostCalculatorTool (5)
+│   ├── 🔧 Used CostCalculatorTool (6)
+│   ├── 🔧 Used CostCalculatorTool (7)
+│   ├── 🔧 Used CostCalculatorTool (8)
+│   ├── 🔧 Used CostCalculatorTool (9)
+│   ├── 🔧 Used CostCalculatorTool (10)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.95ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (13.58ms)
+│   │   ├── ✅ Entity Memory Memory Saved (197.31ms)
+│   │   ├── ✅ Entity Memory Memory Saved (487.05ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.41ms)
+│   │   ├── ✅ Entity Memory Memory Saved (320.89ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.72ms)
+│   │   ├── ✅ Entity Memory Memory Saved (359.99ms)
+│   │   └── ✅ Entity Memory Memory Saved (264.52ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.27ms)
+│           ├── ✅ Short Term Memory (213.58ms)
+│           └── ✅ Entity Memory (292.76ms)
+└── 📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+    Status: Executing Task...
+    ├── 🔧 Used FormatterTool (1)
+    ├── 🔧 Used FormatterTool (2)
+    └── 🔧 Used FormatterTool (3)
+╭──────────────────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Agent: Medical Report Specialist                                                                                        │
+│                                                                                                                          │
+│  Thought: Thought: I will now compile the action items and recommendations based on the medication safety data.          │
+│                                                                                                                          │
+│  Using Tool: FormatterTool                                                                                               │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────── Tool Input ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  "{\"data\": {\"description\": {\"action_items\": \"**Action Items and Recommendations**\\n\\n1. **Monitor Patients**:   │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────── Tool Output ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  {                                                                                                                       │
+│    "description": {                                                                                                      │
+│      "action_items": "**Action Items and Recommendations**\n\n1. **Monitor Patients**: Regularly assess INR levels for   │
+│  patients on Warfarin, particularly when combinations with Aspirin or Ibuprofen are considered.\n\n2. **Patient          │
+│  Education**: Inform patients about the risks associated with Warfarin and Aspirin combinations and the potential need   │
+│  for dosage adjustments.\n\n3. **Consider Drug Alternatives**: Transition patients to safer alternatives based on their  │
+│  health history and potential interactions:\n   - Replace **Ibuprofen** with **Acetaminophen (Tylenol)** for pain        │
+│  relief.\n   - Substitute **Warfarin** with **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)** as they have lower       │
+│  bleeding risks.\n   - Use **Clopidogrel (Plavix)** in place of Aspirin for antiplatelet therapy.\n\n4. **Collaborate    │
+│  with Healthcare Team**: Engage pharmacists for detailed assessments of patient-specific medication management to        │
+│  optimize therapy based on current guidelines.\n\n5. **Monitor for Side Effects**: Implement vigilant monitoring for     │
+│  any signs of bleeding, especially when introducing new medications or alternatives."                                    │
+│    },                                                                                                                    │
+│    "type": "dict[str, Any]"                                                                                              │
+│  }                                                                                                                       │
+│                                                                                                                          │
+│                                                                                                                          │
+│  You ONLY have access to the following tools, and should NEVER make up tools that are not listed here:                   │
+│                                                                                                                          │
+│  Tool Name: FormatterTool                                                                                                │
+│  Tool Arguments: {'data': {'description': None, 'type': 'dict[str, Any]'}, 'format_type': {'description': None, 'type':  │
+│  'str'}}                                                                                                                 │
+│  Tool Description: Format medication analysis data into patient-friendly and technical reports with proper structure     │
+│  and readability                                                                                                         │
+│                                                                                                                          │
+│  IMPORTANT: Use the following format in your response:                                                                   │
+│                                                                                                                          │
+│  ```                                                                                                                     │
+│  Thought: you should always think about what to do                                                                       │
+│  Action: the action to take, only one name of [FormatterTool], just the name, exactly as it's written.                   │
+│  Action Input: the input to the action, just a simple JSON object, enclosed in curly braces, using " to wrap keys and    │
+│  values.                                                                                                                 │
+│  Observation: the result of the action                                                                                   │
+│  ```                                                                                                                     │
+│                                                                                                                          │
+│  Once all necessary information is gathered, retur...                                                                    │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+19:09:52 - LiteLLM:INFO: utils.py:3224 - 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+INFO:LiteLLM:
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInteractionGraphTool (1)
+│   ├── 🔧 Used DrugInfoAPI (1)
+│   ├── 🔧 Used DrugInfoAPI (2)
+│   ├── 🔧 Used DrugInfoAPI (3)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (516.51ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (14.30ms)
+│   │   ├── ✅ Entity Memory Memory Saved (293.80ms)
+│   │   ├── ✅ Entity Memory Memory Saved (281.59ms)
+│   │   └── ✅ Entity Memory Memory Saved (205.94ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.32ms)
+│           ├── ✅ Short Term Memory (212.77ms)
+│           └── ✅ Entity Memory (453.31ms)
+├── 📋 Task: b6f63ff9-3db7-4ae2-a5a4-6b87db137be8
+│   Assigned to: Alternative Medication Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInfoAPI (4)
+│   ├── 🔧 Used DrugInfoAPI (5)
+│   ├── 🔧 Used DrugInfoAPI (6)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (405.57ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (74.75ms)
+│   │   ├── ✅ Entity Memory Memory Saved (393.20ms)
+│   │   ├── ✅ Entity Memory Memory Saved (327.01ms)
+│   │   ├── ✅ Entity Memory Memory Saved (254.91ms)
+│   │   ├── ✅ Entity Memory Memory Saved (287.99ms)
+│   │   ├── ✅ Entity Memory Memory Saved (280.84ms)
+│   │   ├── ✅ Entity Memory Memory Saved (1217.18ms)
+│   │   └── ✅ Entity Memory Memory Saved (522.64ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.26ms)
+│           ├── ✅ Short Term Memory (306.51ms)
+│           └── ✅ Entity Memory (326.82ms)
+├── 📋 Task: f3db6d67-6b03-4b94-9fdf-da09bd82ca73
+│   Assigned to: Patient Safety Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used AllergyFilterTool (1)
+│   ├── 🔧 Used AllergyFilterTool (2)
+│   ├── 🔧 Used AllergyFilterTool (3)
+│   ├── 🔧 Used AllergyFilterTool (4)
+│   ├── 🔧 Used AllergyFilterTool (5)
+│   ├── 🔧 Used AllergyFilterTool (6)
+│   ├── 🔧 Used AllergyFilterTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (404.97ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (90.70ms)
+│   │   ├── ✅ Entity Memory Memory Saved (294.97ms)
+│   │   ├── ✅ Entity Memory Memory Saved (305.62ms)
+│   │   ├── ✅ Entity Memory Memory Saved (242.10ms)
+│   │   ├── ✅ Entity Memory Memory Saved (249.66ms)
+│   │   ├── ✅ Entity Memory Memory Saved (225.59ms)
+│   │   ├── ✅ Entity Memory Memory Saved (240.44ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.00ms)
+│   │   └── ✅ Entity Memory Memory Saved (305.56ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.31ms)
+│           ├── ✅ Short Term Memory (264.88ms)
+│           └── ✅ Entity Memory (215.66ms)
+├── 📋 Task: 2125fced-f046-4bb7-806a-507ad6ff344d
+│   Assigned to: Insurance Coverage Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used FormularyLookupTool (1)
+│   ├── 🔧 Used FormularyLookupTool (2)
+│   ├── 🔧 Used FormularyLookupTool (3)
+│   ├── 🔧 Used FormularyLookupTool (4)
+│   ├── 🔧 Used FormularyLookupTool (5)
+│   ├── 🔧 Used FormularyLookupTool (6)
+│   ├── 🔧 Used FormularyLookupTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.04ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (105.67ms)
+│   │   ├── ✅ Entity Memory Memory Saved (334.42ms)
+│   │   ├── ✅ Entity Memory Memory Saved (209.95ms)
+│   │   ├── ✅ Entity Memory Memory Saved (265.32ms)
+│   │   ├── ✅ Entity Memory Memory Saved (399.60ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.03ms)
+│   │   ├── ✅ Entity Memory Memory Saved (412.38ms)
+│   │   └── ✅ Entity Memory Memory Saved (201.04ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.21ms)
+│           ├── ✅ Short Term Memory (223.96ms)
+│           └── ✅ Entity Memory (189.71ms)
+├── 📋 Task: 3961bb01-5cb4-4495-8535-003ed90a3b47
+│   Assigned to: Medication Cost Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Failed CostCalculatorTool (3)
+│   ├── 🔧 Used CostCalculatorTool (4)
+│   ├── 🔧 Used CostCalculatorTool (5)
+│   ├── 🔧 Used CostCalculatorTool (6)
+│   ├── 🔧 Used CostCalculatorTool (7)
+│   ├── 🔧 Used CostCalculatorTool (8)
+│   ├── 🔧 Used CostCalculatorTool (9)
+│   ├── 🔧 Used CostCalculatorTool (10)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.95ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (13.58ms)
+│   │   ├── ✅ Entity Memory Memory Saved (197.31ms)
+│   │   ├── ✅ Entity Memory Memory Saved (487.05ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.41ms)
+│   │   ├── ✅ Entity Memory Memory Saved (320.89ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.72ms)
+│   │   ├── ✅ Entity Memory Memory Saved (359.99ms)
+│   │   └── ✅ Entity Memory Memory Saved (264.52ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.27ms)
+│           ├── ✅ Short Term Memory (213.58ms)
+│           └── ✅ Entity Memory (292.76ms)
+└── 📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+    Status: Executing Task...
+    ├── 🔧 Used FormatterTool (1)
+    ├── 🔧 Used FormatterTool (2)
+    ├── 🔧 Used FormatterTool (3)
+    └── 🔧 Used FormatterTool (4)
+╭──────────────────────────────────────────────── 🔧 Agent Tool Execution ─────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Agent: Medical Report Specialist                                                                                        │
+│                                                                                                                          │
+│  Thought: Thought: I will now summarize the risk prioritization based on the medication safety data.                     │
+│                                                                                                                          │
+│  Using Tool: FormatterTool                                                                                               │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭─────────────────────────────────────────────────────── Tool Input ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  "{\"data\": {\"description\": {\"risk_prioritization\": \"**Risk Prioritization Summary**\\n\\n1. **High-Risk Medicati  │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────── Tool Output ───────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  {                                                                                                                       │
+│    "description": {                                                                                                      │
+│      "risk_prioritization": "**Risk Prioritization Summary**\n\n1. **High-Risk Medications**:\n   - **Warfarin and       │
+│  Aspirin**: This combination poses the highest risk for severe bleeding, especially in patients with additional          │
+│  bleeding risk factors or those on other anticoagulants. Immediate avoidance and transition to alternatives is critical  │
+│  for patient safety.\n\n2. **Moderate-Risk Medications**:\n   - **Warfarin with Aspirin**: Minor increases in INR can    │
+│  be observed, necessitating close monitoring. Regular INR checks should be adopted when this combination is used,        │
+│  particularly due to the potential for bleeding.\n   - **Ibuprofen with Warfarin**: While the risk is less severe than   │
+│  the Warfarin and Aspirin combination, caution is still warranted due to the risk of gastrointestinal bleeding.\n\n3.    │
+│  **Low-Risk Alternatives**:\n   - **Acetaminophen (Tylenol)**: Recommended as a safer analgesic alternative with         │
+│  minimal bleeding risk.\n   - **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)**: These direct oral anticoagulants      │
+│  present a lower risk than Warfarin, with predictable pharmacokinetics and require less monitoring.\n   - **Clopidogrel  │
+│  (Plavix)**: Preferred alternative for antiplatelet therapy compared to Aspirin due to lower gastrointestinal bleeding   │
+│  risks."                                                                                                                 │
+│    },                                                                                                                    │
+│    "type": "dict[str, Any]"                                                                                              │
+│  }                                                                                                                       │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+19:09:59 - LiteLLM:INFO: utils.py:3224 - 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+INFO:LiteLLM:
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInteractionGraphTool (1)
+│   ├── 🔧 Used DrugInfoAPI (1)
+│   ├── 🔧 Used DrugInfoAPI (2)
+│   ├── 🔧 Used DrugInfoAPI (3)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (516.51ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (14.30ms)
+│   │   ├── ✅ Entity Memory Memory Saved (293.80ms)
+│   │   ├── ✅ Entity Memory Memory Saved (281.59ms)
+│   │   └── ✅ Entity Memory Memory Saved (205.94ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.32ms)
+│           ├── ✅ Short Term Memory (212.77ms)
+│           └── ✅ Entity Memory (453.31ms)
+├── 📋 Task: b6f63ff9-3db7-4ae2-a5a4-6b87db137be8
+│   Assigned to: Alternative Medication Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInfoAPI (4)
+│   ├── 🔧 Used DrugInfoAPI (5)
+│   ├── 🔧 Used DrugInfoAPI (6)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (405.57ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (74.75ms)
+│   │   ├── ✅ Entity Memory Memory Saved (393.20ms)
+│   │   ├── ✅ Entity Memory Memory Saved (327.01ms)
+│   │   ├── ✅ Entity Memory Memory Saved (254.91ms)
+│   │   ├── ✅ Entity Memory Memory Saved (287.99ms)
+│   │   ├── ✅ Entity Memory Memory Saved (280.84ms)
+│   │   ├── ✅ Entity Memory Memory Saved (1217.18ms)
+│   │   └── ✅ Entity Memory Memory Saved (522.64ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.26ms)
+│           ├── ✅ Short Term Memory (306.51ms)
+│           └── ✅ Entity Memory (326.82ms)
+├── 📋 Task: f3db6d67-6b03-4b94-9fdf-da09bd82ca73
+│   Assigned to: Patient Safety Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used AllergyFilterTool (1)
+│   ├── 🔧 Used AllergyFilterTool (2)
+│   ├── 🔧 Used AllergyFilterTool (3)
+│   ├── 🔧 Used AllergyFilterTool (4)
+│   ├── 🔧 Used AllergyFilterTool (5)
+│   ├── 🔧 Used AllergyFilterTool (6)
+│   ├── 🔧 Used AllergyFilterTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (404.97ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (90.70ms)
+│   │   ├── ✅ Entity Memory Memory Saved (294.97ms)
+│   │   ├── ✅ Entity Memory Memory Saved (305.62ms)
+│   │   ├── ✅ Entity Memory Memory Saved (242.10ms)
+│   │   ├── ✅ Entity Memory Memory Saved (249.66ms)
+│   │   ├── ✅ Entity Memory Memory Saved (225.59ms)
+│   │   ├── ✅ Entity Memory Memory Saved (240.44ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.00ms)
+│   │   └── ✅ Entity Memory Memory Saved (305.56ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.31ms)
+│           ├── ✅ Short Term Memory (264.88ms)
+│           └── ✅ Entity Memory (215.66ms)
+├── 📋 Task: 2125fced-f046-4bb7-806a-507ad6ff344d
+│   Assigned to: Insurance Coverage Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used FormularyLookupTool (1)
+│   ├── 🔧 Used FormularyLookupTool (2)
+│   ├── 🔧 Used FormularyLookupTool (3)
+│   ├── 🔧 Used FormularyLookupTool (4)
+│   ├── 🔧 Used FormularyLookupTool (5)
+│   ├── 🔧 Used FormularyLookupTool (6)
+│   ├── 🔧 Used FormularyLookupTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.04ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (105.67ms)
+│   │   ├── ✅ Entity Memory Memory Saved (334.42ms)
+│   │   ├── ✅ Entity Memory Memory Saved (209.95ms)
+│   │   ├── ✅ Entity Memory Memory Saved (265.32ms)
+│   │   ├── ✅ Entity Memory Memory Saved (399.60ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.03ms)
+│   │   ├── ✅ Entity Memory Memory Saved (412.38ms)
+│   │   └── ✅ Entity Memory Memory Saved (201.04ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.21ms)
+│           ├── ✅ Short Term Memory (223.96ms)
+│           └── ✅ Entity Memory (189.71ms)
+├── 📋 Task: 3961bb01-5cb4-4495-8535-003ed90a3b47
+│   Assigned to: Medication Cost Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Failed CostCalculatorTool (3)
+│   ├── 🔧 Used CostCalculatorTool (4)
+│   ├── 🔧 Used CostCalculatorTool (5)
+│   ├── 🔧 Used CostCalculatorTool (6)
+│   ├── 🔧 Used CostCalculatorTool (7)
+│   ├── 🔧 Used CostCalculatorTool (8)
+│   ├── 🔧 Used CostCalculatorTool (9)
+│   ├── 🔧 Used CostCalculatorTool (10)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.95ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (13.58ms)
+│   │   ├── ✅ Entity Memory Memory Saved (197.31ms)
+│   │   ├── ✅ Entity Memory Memory Saved (487.05ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.41ms)
+│   │   ├── ✅ Entity Memory Memory Saved (320.89ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.72ms)
+│   │   ├── ✅ Entity Memory Memory Saved (359.99ms)
+│   │   └── ✅ Entity Memory Memory Saved (264.52ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.27ms)
+│           ├── ✅ Short Term Memory (213.58ms)
+│           └── ✅ Entity Memory (292.76ms)
+└── 📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+    Status: Executing Task...
+    ├── 🔧 Used FormatterTool (1)
+    ├── 🔧 Used FormatterTool (2)
+    ├── 🔧 Used FormatterTool (3)
+    └── 🔧 Used FormatterTool (4)
+╭───────────────────────────────────────────────── ✅ Agent Final Answer ──────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Agent: Medical Report Specialist                                                                                        │
+│                                                                                                                          │
+│  Final Answer:                                                                                                           │
+│  1. **Patient-Friendly Summary Report**:                                                                                 │
+│     **Medication Safety Summary**                                                                                        │
+│     This report outlines the potential risks and alternative treatments regarding commonly prescribed medications like   │
+│  Warfarin, Aspirin, and Ibuprofen for patients at risk of bleeding.                                                      │
+│                                                                                                                          │
+│     **High-Risk Drug Interactions**:                                                                                     │
+│     - **Warfarin and Aspirin**: This combination significantly increases bleeding risks.                                 │
+│                                                                                                                          │
+│     **Moderate-Risk Interactions**:                                                                                      │
+│     - Co-administration can require more frequent monitoring of INR levels.                                              │
+│                                                                                                                          │
+│     **Alternatives**:                                                                                                    │
+│     - **Ibuprofen**: Avoid due to allergy and bleeding risks. Use **Acetaminophen (Tylenol)** instead as it has a lower  │
+│  risk for gastrointestinal bleeding.                                                                                     │
+│     - **Warfarin**: Consider **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)**, which have predictable effects and     │
+│  lower bleeding risks.                                                                                                   │
+│     - **Aspirin**: Alternative is **Clopidogrel (Plavix)** for lower bleeding risk.                                      │
+│                                                                                                                          │
+│     **Monitoring**:                                                                                                      │
+│     - Always monitor for signs of bleeding and renal function when using anticoagulants.                                 │
+│                                                                                                                          │
+│  2. **Detailed Technical Report for Healthcare Providers**:                                                              │
+│     **Comprehensive Medication Analysis for Healthcare Providers**                                                       │
+│     1. **High-Risk Drug Interactions**:                                                                                  │
+│        - **Warfarin and Aspirin**: Increased risk of severe bleeding due to antiplatelet effects of Aspirin enhancing    │
+│  Warfarin's anticoagulant properties. This combination should be avoided in patients with active bleeding disorders or   │
+│  on other anticoagulants.                                                                                                │
+│                                                                                                                          │
+│     2. **Moderate-Risk Interactions**:                                                                                   │
+│        - Co-administration of Warfarin and Aspirin may cause minor increases in INR, necessitating more frequent         │
+│  monitoring and potential dose adjustments of Warfarin to minimize bleeding risks.                                       │
+│                                                                                                                          │
+│     3. **Minor Interactions**:                                                                                           │
+│        - **Ibuprofen and Warfarin**: While lower risk than the above combination, caution is warranted since NSAIDs can  │
+│  increase gastrointestinal bleeding risks with anticoagulants.                                                           │
+│                                                                                                                          │
+│     4. **Contraindications**:                                                                                            │
+│        - Combination of Warfarin and Aspirin is contraindicated in patients with active bleeding, peptic ulcer disease,  │
+│  or severe hepatic impairment. Caution is also needed with patients having gastrointestinal or renal issues.             │
+│                                                                                                                          │
+│     5. **Safer Alternatives**:                                                                                           │
+│        - **Ibuprofen Alternative**: **Acetaminophen (Tylenol)** recommended as it has a significantly lower              │
+│  gastrointestinal bleeding risk; dosage typically 500-1000 mg every 4-6 hours as needed, not exceeding 3000 mg/day.      │
+│        - **Warfarin Alternative**: Direct oral anticoagulants such as **Apixaban (Eliquis)** or **Rivaroxaban            │
+│  (Xarelto)** are suggested; these have predictable pharmacokinetics and lower bleeding risks.                            │
+│        - **Aspirin Alternative**: **Clopidogrel (Plavix)** can offer antiplatelet efficacy with lower gastrointestinal   │
+│  bleeding risks.                                                                                                         │
+│                                                                                                                          │
+│     6. **Monitoring and Recommendations**:                                                                               │
+│        - Recommend continuous monitoring of renal function and signs of bleeding, especially during transitions to new   │
+│  anticoagulants. Collaborate closely with pharmacists and utilize their expertise for dosage adjustments and safety      │
+│  monitoring.                                                                                                             │
+│                                                                                                                          │
+│  3. **Action Items and Recommendations**:                                                                                │
+│     **Action Items and Recommendations**                                                                                 │
+│     1. **Monitor Patients**: Regularly assess INR levels for patients on Warfarin, particularly when combinations with   │
+│  Aspirin or Ibuprofen are considered.                                                                                    │
+│     2. **Patient Education**: Inform patients about the risks associated with Warfarin and Aspirin combinations and the  │
+│  potential need for dosage adjustments.                                                                                  │
+│     3. **Consider Drug Alternatives**: Transition patients to safer alternatives based on their health history and       │
+│  potential interactions:                                                                                                 │
+│        - Replace **Ibuprofen** with **Acetaminophen (Tylenol)** for pain relief.                                         │
+│        - Substitute **Warfarin** with **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)** as they have lower bleeding    │
+│  risks.                                                                                                                  │
+│        - Use **Clopidogrel (Plavix)** in place of Aspirin for antiplatelet therapy.                                      │
+│     4. **Collaborate with Healthcare Team**: Engage pharmacists for detailed assessments of patient-specific medication  │
+│  management to optimize therapy based on current guidelines.                                                             │
+│     5. **Monitor for Side Effects**: Implement vigilant monitoring for any signs of bleeding, especially when            │
+│  introducing new medications or alternatives.                                                                            │
+│                                                                                                                          │
+│  4. **Risk Prioritization Summary**:                                                                                     │
+│     **Risk Prioritization Summary**                                                                                      │
+│     1. **High-Risk Medications**:                                                                                        │
+│        - **Warfarin and Aspirin**: This combination poses the highest risk for severe bleeding, especially in patients   │
+│  with additional bleeding risk factors or those on other anticoagulants. Immediate avoidance and transition to           │
+│  alternatives is critical for patient safety.                                                                            │
+│                                                                                                                          │
+│     2. **Moderate-Risk Medications**:                                                                                    │
+│        - **Warfarin with Aspirin**: Minor increases in INR can be observed, necessitating close monitoring. Regular INR  │
+│  checks should be adopted when this combination is used, particularly due to the potential for bleeding.                 │
+│        - **Ibuprofen with Warfarin**: While the risk is less severe than the Warfarin and Aspirin combination, caution   │
+│  is still warranted due to the risk of gastrointestinal bleeding.                                                        │
+│                                                                                                                          │
+│     3. **Low-Risk Alternatives**:                                                                                        │
+│        - **Acetaminophen (Tylenol)**: Recommended as a safer analgesic alternative with minimal bleeding risk.           │
+│        - **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)**: These direct oral anticoagulants present a lower risk      │
+│  than Warfarin, with predictable pharmacokinetics and require less monitoring.                                           │
+│        - **Clopidogrel (Plavix)**: Preferred alternative for antiplatelet therapy compared to Aspirin due to lower       │
+│  gastrointestinal bleeding risks.                                                                                        │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+├── 🔧 Used FormatterTool (1)
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+├── 🔧 Used FormatterTool (1)
+├── 🔧 Used FormatterTool (2)
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+Status: Executing Task...
+🚀 Crew: crew
+├── 📋 Task: 4ca806db-deda-4279-98df-6f97cc029a3a
+│   Assigned to: Drug Interaction Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInteractionGraphTool (1)
+│   ├── 🔧 Used DrugInfoAPI (1)
+│   ├── 🔧 Used DrugInfoAPI (2)
+│   ├── 🔧 Used DrugInfoAPI (3)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (516.51ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (14.30ms)
+│   │   ├── ✅ Entity Memory Memory Saved (293.80ms)
+│   │   ├── ✅ Entity Memory Memory Saved (281.59ms)
+│   │   └── ✅ Entity Memory Memory Saved (205.94ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.32ms)
+│           ├── ✅ Short Term Memory (212.77ms)
+│           └── ✅ Entity Memory (453.31ms)
+├── 📋 Task: b6f63ff9-3db7-4ae2-a5a4-6b87db137be8
+│   Assigned to: Alternative Medication Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used DrugInfoAPI (4)
+│   ├── 🔧 Used DrugInfoAPI (5)
+│   ├── 🔧 Used DrugInfoAPI (6)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (405.57ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (74.75ms)
+│   │   ├── ✅ Entity Memory Memory Saved (393.20ms)
+│   │   ├── ✅ Entity Memory Memory Saved (327.01ms)
+│   │   ├── ✅ Entity Memory Memory Saved (254.91ms)
+│   │   ├── ✅ Entity Memory Memory Saved (287.99ms)
+│   │   ├── ✅ Entity Memory Memory Saved (280.84ms)
+│   │   ├── ✅ Entity Memory Memory Saved (1217.18ms)
+│   │   └── ✅ Entity Memory Memory Saved (522.64ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.26ms)
+│           ├── ✅ Short Term Memory (306.51ms)
+│           └── ✅ Entity Memory (326.82ms)
+├── 📋 Task: f3db6d67-6b03-4b94-9fdf-da09bd82ca73
+│   Assigned to: Patient Safety Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used AllergyFilterTool (1)
+│   ├── 🔧 Used AllergyFilterTool (2)
+│   ├── 🔧 Used AllergyFilterTool (3)
+│   ├── 🔧 Used AllergyFilterTool (4)
+│   ├── 🔧 Used AllergyFilterTool (5)
+│   ├── 🔧 Used AllergyFilterTool (6)
+│   ├── 🔧 Used AllergyFilterTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (404.97ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (90.70ms)
+│   │   ├── ✅ Entity Memory Memory Saved (294.97ms)
+│   │   ├── ✅ Entity Memory Memory Saved (305.62ms)
+│   │   ├── ✅ Entity Memory Memory Saved (242.10ms)
+│   │   ├── ✅ Entity Memory Memory Saved (249.66ms)
+│   │   ├── ✅ Entity Memory Memory Saved (225.59ms)
+│   │   ├── ✅ Entity Memory Memory Saved (240.44ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.00ms)
+│   │   └── ✅ Entity Memory Memory Saved (305.56ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.31ms)
+│           ├── ✅ Short Term Memory (264.88ms)
+│           └── ✅ Entity Memory (215.66ms)
+├── 📋 Task: 2125fced-f046-4bb7-806a-507ad6ff344d
+│   Assigned to: Insurance Coverage Specialist
+│   Status: ✅ Completed
+│   ├── 🔧 Used FormularyLookupTool (1)
+│   ├── 🔧 Used FormularyLookupTool (2)
+│   ├── 🔧 Used FormularyLookupTool (3)
+│   ├── 🔧 Used FormularyLookupTool (4)
+│   ├── 🔧 Used FormularyLookupTool (5)
+│   ├── 🔧 Used FormularyLookupTool (6)
+│   ├── 🔧 Used FormularyLookupTool (7)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.04ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (105.67ms)
+│   │   ├── ✅ Entity Memory Memory Saved (334.42ms)
+│   │   ├── ✅ Entity Memory Memory Saved (209.95ms)
+│   │   ├── ✅ Entity Memory Memory Saved (265.32ms)
+│   │   ├── ✅ Entity Memory Memory Saved (399.60ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.03ms)
+│   │   ├── ✅ Entity Memory Memory Saved (412.38ms)
+│   │   └── ✅ Entity Memory Memory Saved (201.04ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.21ms)
+│           ├── ✅ Short Term Memory (223.96ms)
+│           └── ✅ Entity Memory (189.71ms)
+├── 📋 Task: 3961bb01-5cb4-4495-8535-003ed90a3b47
+│   Assigned to: Medication Cost Analyst
+│   Status: ✅ Completed
+│   ├── 🔧 Failed CostCalculatorTool (3)
+│   ├── 🔧 Used CostCalculatorTool (4)
+│   ├── 🔧 Used CostCalculatorTool (5)
+│   ├── 🔧 Used CostCalculatorTool (6)
+│   ├── 🔧 Used CostCalculatorTool (7)
+│   ├── 🔧 Used CostCalculatorTool (8)
+│   ├── 🔧 Used CostCalculatorTool (9)
+│   ├── 🔧 Used CostCalculatorTool (10)
+│   ├── 🧠 Memory Update Overall
+│   │   ├── ✅ Short Term Memory Memory Saved (431.95ms)
+│   │   ├── ✅ Long Term Memory Memory Saved (13.58ms)
+│   │   ├── ✅ Entity Memory Memory Saved (197.31ms)
+│   │   ├── ✅ Entity Memory Memory Saved (487.05ms)
+│   │   ├── ✅ Entity Memory Memory Saved (276.41ms)
+│   │   ├── ✅ Entity Memory Memory Saved (320.89ms)
+│   │   ├── ✅ Entity Memory Memory Saved (245.72ms)
+│   │   ├── ✅ Entity Memory Memory Saved (359.99ms)
+│   │   └── ✅ Entity Memory Memory Saved (264.52ms)
+│   └── ✅ Memory Retrieval Completed
+│       └── Sources Used
+│           ├── ✅ Long Term Memory (0.27ms)
+│           ├── ✅ Short Term Memory (213.58ms)
+│           └── ✅ Entity Memory (292.76ms)
+└── 📋 Task: 4cf10b7b-8444-4927-8328-f3e920ec687c
+    Assigned to: Medical Report Specialist
+    Status: ✅ Completed
+    ├── 🔧 Used FormatterTool (1)
+    ├── 🔧 Used FormatterTool (2)
+    ├── 🔧 Used FormatterTool (3)
+    ├── 🔧 Used FormatterTool (4)
+    └── 🧠 Memory Update Overall
+        ├── ✅ Short Term Memory Memory Saved (302.16ms)
+        ├── ✅ Long Term Memory Memory Saved (122.22ms)
+        ├── ✅ Entity Memory Memory Saved (252.16ms)
+        ├── ✅ Entity Memory Memory Saved (218.08ms)
+        ├── ✅ Entity Memory Memory Saved (311.82ms)
+        ├── ✅ Entity Memory Memory Saved (396.73ms)
+        ├── ✅ Entity Memory Memory Saved (299.49ms)
+        ├── ✅ Entity Memory Memory Saved (224.07ms)
+        └── ✅ Entity Memory Memory Saved (238.95ms)
+╭──────────────────────────────────────────────────── Task Completion ─────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Task Completed                                                                                                          │
+│  Name: 4cf10b7b-8444-4927-8328-f3e920ec687c                                                                              │
+│  Agent: Medical Report Specialist                                                                                        │
+│  Tool Args:                                                                                                              │
+│                                                                                                                          │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+╭──────────────────────────────────────────────────── Crew Completion ─────────────────────────────────────────────────────╮
+│                                                                                                                          │
+│  Crew Execution Completed                                                                                                │
+│  Name: crew                                                                                                              │
+│  ID: a451488e-fa1c-4f47-b7bc-5cd0cb0d0ae2                                                                                │
+│  Tool Args:                                                                                                              │
+│  Final Output: 1. **Patient-Friendly Summary Report**:                                                                   │
+│     **Medication Safety Summary**                                                                                        │
+│     This report outlines the potential risks and alternative treatments regarding commonly prescribed medications like   │
+│  Warfarin, Aspirin, and Ibuprofen for patients at risk of bleeding.                                                      │
+│                                                                                                                          │
+│     **High-Risk Drug Interactions**:                                                                                     │
+│     - **Warfarin and Aspirin**: This combination significantly increases bleeding risks.                                 │
+│                                                                                                                          │
+│     **Moderate-Risk Interactions**:                                                                                      │
+│     - Co-administration can require more frequent monitoring of INR levels.                                              │
+│                                                                                                                          │
+│     **Alternatives**:                                                                                                    │
+│     - **Ibuprofen**: Avoid due to allergy and bleeding risks. Use **Acetaminophen (Tylenol)** instead as it has a lower  │
+│  risk for gastrointestinal bleeding.                                                                                     │
+│     - **Warfarin**: Consider **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)**, which have predictable effects and     │
+│  lower bleeding risks.                                                                                                   │
+│     - **Aspirin**: Alternative is **Clopidogrel (Plavix)** for lower bleeding risk.                                      │
+│                                                                                                                          │
+│     **Monitoring**:                                                                                                      │
+│     - Always monitor for signs of bleeding and renal function when using anticoagulants.                                 │
+│                                                                                                                          │
+│  2. **Detailed Technical Report for Healthcare Providers**:                                                              │
+│     **Comprehensive Medication Analysis for Healthcare Providers**                                                       │
+│     1. **High-Risk Drug Interactions**:                                                                                  │
+│        - **Warfarin and Aspirin**: Increased risk of severe bleeding due to antiplatelet effects of Aspirin enhancing    │
+│  Warfarin's anticoagulant properties. This combination should be avoided in patients with active bleeding disorders or   │
+│  on other anticoagulants.                                                                                                │
+│                                                                                                                          │
+│     2. **Moderate-Risk Interactions**:                                                                                   │
+│        - Co-administration of Warfarin and Aspirin may cause minor increases in INR, necessitating more frequent         │
+│  monitoring and potential dose adjustments of Warfarin to minimize bleeding risks.                                       │
+│                                                                                                                          │
+│     3. **Minor Interactions**:                                                                                           │
+│        - **Ibuprofen and Warfarin**: While lower risk than the above combination, caution is warranted since NSAIDs can  │
+│  increase gastrointestinal bleeding risks with anticoagulants.                                                           │
+│                                                                                                                          │
+│     4. **Contraindications**:                                                                                            │
+│        - Combination of Warfarin and Aspirin is contraindicated in patients with active bleeding, peptic ulcer disease,  │
+│  or severe hepatic impairment. Caution is also needed with patients having gastrointestinal or renal issues.             │
+│                                                                                                                          │
+│     5. **Safer Alternatives**:                                                                                           │
+│        - **Ibuprofen Alternative**: **Acetaminophen (Tylenol)** recommended as it has a significantly lower              │
+│  gastrointestinal bleeding risk; dosage typically 500-1000 mg every 4-6 hours as needed, not exceeding 3000 mg/day.      │
+│        - **Warfarin Alternative**: Direct oral anticoagulants such as **Apixaban (Eliquis)** or **Rivaroxaban            │
+│  (Xarelto)** are suggested; these have predictable pharmacokinetics and lower bleeding risks.                            │
+│        - **Aspirin Alternative**: **Clopidogrel (Plavix)** can offer antiplatelet efficacy with lower gastrointestinal   │
+│  bleeding risks.                                                                                                         │
+│                                                                                                                          │
+│     6. **Monitoring and Recommendations**:                                                                               │
+│        - Recommend continuous monitoring of renal function and signs of bleeding, especially during transitions to new   │
+│  anticoagulants. Collaborate closely with pharmacists and utilize their expertise for dosage adjustments and safety      │
+│  monitoring.                                                                                                             │
+│                                                                                                                          │
+│  3. **Action Items and Recommendations**:                                                                                │
+│     **Action Items and Recommendations**                                                                                 │
+│     1. **Monitor Patients**: Regularly assess INR levels for patients on Warfarin, particularly when combinations with   │
+│  Aspirin or Ibuprofen are considered.                                                                                    │
+│     2. **Patient Education**: Inform patients about the risks associated with Warfarin and Aspirin combinations and the  │
+│  potential need for dosage adjustments.                                                                                  │
+│     3. **Consider Drug Alternatives**: Transition patients to safer alternatives based on their health history and       │
+│  potential interactions:                                                                                                 │
+│        - Replace **Ibuprofen** with **Acetaminophen (Tylenol)** for pain relief.                                         │
+│        - Substitute **Warfarin** with **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)** as they have lower bleeding    │
+│  risks.                                                                                                                  │
+│        - Use **Clopidogrel (Plavix)** in place of Aspirin for antiplatelet therapy.                                      │
+│     4. **Collaborate with Healthcare Team**: Engage pharmacists for detailed assessments of patient-specific medication  │
+│  management to optimize therapy based on current guidelines.                                                             │
+│     5. **Monitor for Side Effects**: Implement vigilant monitoring for any signs of bleeding, especially when            │
+│  introducing new medications or alternatives.                                                                            │
+│                                                                                                                          │
+│  4. **Risk Prioritization Summary**:                                                                                     │
+│     **Risk Prioritization Summary**                                                                                      │
+│     1. **High-Risk Medications**:                                                                                        │
+│        - **Warfarin and Aspirin**: This combination poses the highest risk for severe bleeding, especially in patients   │
+│  with additional bleeding risk factors or those on other anticoagulants. Immediate avoidance and transition to           │
+│  alternatives is critical for patient safety.                                                                            │
+│                                                                                                                          │
+│     2. **Moderate-Risk Medications**:                                                                                    │
+│        - **Warfarin with Aspirin**: Minor increases in INR can be observed, necessitating close monitoring. Regular INR  │
+│  checks should be adopted when this combination is used, particularly due to the potential for bleeding.                 │
+│        - **Ibuprofen with Warfarin**: While the risk is less severe than the Warfarin and Aspirin combination, caution   │
+│  is still warranted due to the risk of gastrointestinal bleeding.                                                        │
+│                                                                                                                          │
+│     3. **Low-Risk Alternatives**:                                                                                        │
+│        - **Acetaminophen (Tylenol)**: Recommended as a safer analgesic alternative with minimal bleeding risk.           │
+│        - **Apixaban (Eliquis)** or **Rivaroxaban (Xarelto)**: These direct oral anticoagulants present a lower risk      │
+│  than Warfarin, with predictable pharmacokinetics and require less monitoring.                                           │
+│        - **Clopidogrel (Plavix)**: Preferred alternative for antiplatelet therapy compared to Aspirin due to lower       │
+│  gastrointestinal bleeding risks.                                                                                        │
+│                                                                                                                          │
+│                                                                                                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+WARNING:utils.memory:Session not found: session_20250801_190644_762f4fab
+WARNING:utils.memory:Session not found: session_20250801_190644_762f4fab
+INFO:agents.orchestrator:Orchestrated analysis completed for session session_20250801_190644_762f4fab
+INFO:main:Analysis completed successfully for session session_20250801_190644_762f4fab
+INFO:     172.31.71.98:34888 - "POST /api/run HTTP/1.1" 200 OK
+INFO:watchfiles.main:6 changes detected
+INFO:     172.31.71.98:50786 - "GET / HTTP/1.1" 200 OK
+INFO:     172.31.71.98:50786 - "GET / HTTP/1.1" 200 OK

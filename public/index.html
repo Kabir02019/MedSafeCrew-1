@@ -234,13 +234,16 @@
         });
 
         function displayResults(data) {
-            // Parse the comprehensive analysis data
-            const analysis = data.analysis || data.summary || '';
+            // Parse the comprehensive analysis data using correct backend response fields
+            const analysis = data.report || data.techReport || data.analysis || data.summary || '';
             const interactions = extractSection(analysis, 'Drug Interactions') || extractSection(analysis, 'Interactions') || 'No drug interactions detected.';
             const alternatives = extractSection(analysis, 'Safer Alternatives') || extractSection(analysis, 'Alternative') || 'No alternative recommendations available.';
             const coverage = extractSection(analysis, 'Insurance Coverage') || extractSection(analysis, 'Coverage') || 'Insurance coverage information not available.';
             const costs = extractSection(analysis, 'Cost') || 'Cost estimation not available.';
             const safety = extractSection(analysis, 'Patient Safety') || extractSection(analysis, 'Safety') || 'Patient safety information processed.';
+            
+            console.log('Backend response data:', data);
+            console.log('Analysis text:', analysis);
             
             const html = `
                 <!-- Success Banner -->

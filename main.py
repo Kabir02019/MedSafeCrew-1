@@ -92,7 +92,12 @@ async def analyze_medications(request: MedicationRequest) -> MedicationResponse:
             status="complete",
             report=patient_report,
             techReport=technical_report,
-            session_id=session_id
+            session_id=session_id,
+            medications_analyzed=request.medications,
+            interactions_found=len([line for line in patient_report.split('\n') if 'interaction' in line.lower()]),
+            high_risk_interactions=len([line for line in patient_report.split('\n') if 'high' in line.lower() and 'risk' in line.lower()]),
+            alternatives_suggested=len([line for line in patient_report.split('\n') if 'alternative' in line.lower() or 'safer' in line.lower()]),
+            overall_risk_level="MODERATE" if "high" in patient_report.lower() else "LOW"
         )
         
     except Exception as e:
