@@ -184,16 +184,36 @@
             };
 
             try {
-                // Get the current host for the API call
-                const apiUrl = window.location.protocol + '//' + window.location.hostname + ':8000/run';
+                // Try multiple API endpoint options for Replit environment
+                const apiUrls = [
+                    '/api/run',  // Proxy endpoint (same server)
+                    '/run',      // Direct endpoint
+                    'http://localhost:5000/run'  // Local development fallback
+                ];
                 
-                const response = await fetch(apiUrl, {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify(requestData)
-                });
+                let response;
+                let lastError;
+                
+                for (const apiUrl of apiUrls) {
+                    try {
+                        console.log('Trying API URL:', apiUrl);
+                        response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                            },
+                            body: JSON.stringify(requestData),
+                            mode: 'cors',
+                            credentials: 'same-origin'
+                        });
+                        
+                        if (response.ok) break;
+                    } catch (err) {
+                        lastError = err;
+                        console.warn('Failed with API URL:', apiUrl, err);
+                        continue;
+                    }
+                }
 
                 if (!response.ok) {
                     throw new Error(`HTTP error! status: ${response.status}`);

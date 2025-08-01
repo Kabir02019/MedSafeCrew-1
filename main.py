@@ -5,10 +5,12 @@ FastAPI backend with CrewAI multi-agent orchestration
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, FileResponse
+from fastapi.staticfiles import StaticFiles
 import logging
 import uvicorn
 from typing import Dict, Any
+import os
 
 from models.input import MedicationRequest, MedicationResponse
 from agents.orchestrator import MedSafeOrchestratorAgent
@@ -174,12 +176,27 @@ async def list_sessions() -> Dict[str, Any]:
         logger.error(f"Error listing sessions: {str(e)}")
         raise HTTPException(status_code=500, detail=f"Error listing sessions: {str(e)}")
 
+# Add API proxy endpoint to handle frontend requests
+@app.post("/api/run")
+async def api_proxy(request: MedicationRequest) -> MedicationResponse:
+    """Proxy endpoint for frontend API calls"""
+    return await analyze_medications(request)
+
+# Mount static files - serve frontend from public directory
+if os.path.exists("public"):
+    app.mount("/static", StaticFiles(directory="public"), name="static")
+    
+    @app.get("/app")
+    async def serve_frontend():
+        """Serve the frontend application"""
+        return FileResponse("public/index.html")
+
 if __name__ == "__main__":
     # Run the FastAPI server
     uvicorn.run(
         "main:app",
         host="0.0.0.0",
-        port=8000,
+        port=5000,
         reload=True,
         log_level="info"
     )
