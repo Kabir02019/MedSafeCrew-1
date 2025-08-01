@@ -44,6 +44,25 @@
                             placeholder="Enter medications separated by commas (e.g., Aspirin 81mg, Warfarin 5mg, Metformin 500mg)"
                             required
                         ></textarea>
+                        
+                        <!-- Preset Examples -->
+                        <div class="mt-2">
+                            <p class="text-sm text-gray-600 mb-2">Try these examples:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <button type="button" onclick="setPreset('cardiac')" class="px-3 py-1 text-xs bg-blue-100 text-blue-700 rounded-full hover:bg-blue-200 transition-colors">
+                                    Cardiac Patient
+                                </button>
+                                <button type="button" onclick="setPreset('diabetes')" class="px-3 py-1 text-xs bg-green-100 text-green-700 rounded-full hover:bg-green-200 transition-colors">
+                                    Diabetes Management
+                                </button>
+                                <button type="button" onclick="setPreset('elderly')" class="px-3 py-1 text-xs bg-purple-100 text-purple-700 rounded-full hover:bg-purple-200 transition-colors">
+                                    Elderly Polypharmacy
+                                </button>
+                                <button type="button" onclick="setPreset('pain')" class="px-3 py-1 text-xs bg-orange-100 text-orange-700 rounded-full hover:bg-orange-200 transition-colors">
+                                    Pain Management
+                                </button>
+                            </div>
+                        </div>
                     </div>
 
                     <!-- Allergies -->
@@ -234,16 +253,34 @@
         });
 
         function displayResults(data) {
-            // Parse the comprehensive analysis data using correct backend response fields
-            const analysis = data.report || data.techReport || data.analysis || data.summary || '';
-            const interactions = extractSection(analysis, 'Drug Interactions') || extractSection(analysis, 'Interactions') || 'No drug interactions detected.';
-            const alternatives = extractSection(analysis, 'Safer Alternatives') || extractSection(analysis, 'Alternative') || 'No alternative recommendations available.';
-            const coverage = extractSection(analysis, 'Insurance Coverage') || extractSection(analysis, 'Coverage') || 'Insurance coverage information not available.';
-            const costs = extractSection(analysis, 'Cost') || 'Cost estimation not available.';
-            const safety = extractSection(analysis, 'Patient Safety') || extractSection(analysis, 'Safety') || 'Patient safety information processed.';
+            // Use the more comprehensive techReport for detailed analysis
+            const fullAnalysis = data.techReport || data.report || '';
+            const patientSummary = data.report || '';
             
             console.log('Backend response data:', data);
-            console.log('Analysis text:', analysis);
+            console.log('Tech Report (full analysis):', fullAnalysis);
+            console.log('Patient Report (summary):', patientSummary);
+            
+            // Extract sections from the technical report which has more detail
+            const interactions = extractSection(fullAnalysis, 'Drug Interactions') || 
+                               extractSection(fullAnalysis, 'Interactions') || 
+                               extractSection(fullAnalysis, 'High-Risk') ||
+                               'No drug interactions detected.';
+            const alternatives = extractSection(fullAnalysis, 'Safer Alternatives') || 
+                               extractSection(fullAnalysis, 'Alternative') || 
+                               extractSection(fullAnalysis, 'Recommended Alternatives') ||
+                               'No alternative recommendations available.';
+            const coverage = extractSection(fullAnalysis, 'Insurance Coverage') || 
+                           extractSection(fullAnalysis, 'Coverage') || 
+                           extractSection(fullAnalysis, 'Drug Coverage') ||
+                           'Insurance coverage information not available.';
+            const costs = extractSection(fullAnalysis, 'Cost') || 
+                        extractSection(fullAnalysis, 'Financial') ||
+                        'Cost estimation not available.';
+            const safety = extractSection(fullAnalysis, 'Patient Safety') || 
+                         extractSection(fullAnalysis, 'Safety') || 
+                         extractSection(fullAnalysis, 'Risk') ||
+                         'Patient safety information processed.';
             
             const html = `
                 <!-- Success Banner -->
@@ -452,6 +489,55 @@
             errorContent.textContent = message;
             errorSection.classList.remove('hidden');
             errorSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Preset example functions
+        function setPreset(type) {
+            const medicationsField = document.getElementById('medications');
+            const allergiesField = document.getElementById('allergies');
+            const ageField = document.getElementById('age');
+            const genderField = document.getElementById('gender');
+            const insuranceField = document.getElementById('insurance');
+            
+            const presets = {
+                cardiac: {
+                    medications: 'Lisinopril 10mg, Metoprolol 50mg, Atorvastatin 20mg, Aspirin 81mg, Warfarin 5mg',
+                    allergies: 'Penicillin',
+                    age: '65',
+                    gender: 'male',
+                    insurance: 'Medicare Part D'
+                },
+                diabetes: {
+                    medications: 'Metformin 1000mg, Glipizide 5mg, Lisinopril 5mg, Atorvastatin 40mg, Aspirin 81mg',
+                    allergies: 'Sulfa drugs',
+                    age: '58',
+                    gender: 'female',
+                    insurance: 'Blue Cross Blue Shield'
+                },
+                elderly: {
+                    medications: 'Amlodipine 5mg, Metformin 500mg, Omeprazole 20mg, Atorvastatin 40mg, Tramadol 50mg, Alprazolam 0.25mg',
+                    allergies: 'Penicillin, Codeine',
+                    age: '78',
+                    gender: 'female',
+                    insurance: 'Medicare'
+                },
+                pain: {
+                    medications: 'Ibuprofen 600mg, Tramadol 100mg, Gabapentin 300mg, Cyclobenzaprine 10mg, Omeprazole 20mg',
+                    allergies: 'Morphine',
+                    age: '45',
+                    gender: 'male',
+                    insurance: 'Aetna'
+                }
+            };
+            
+            if (presets[type]) {
+                const preset = presets[type];
+                medicationsField.value = preset.medications;
+                allergiesField.value = preset.allergies;
+                ageField.value = preset.age;
+                genderField.value = preset.gender;
+                insuranceField.value = preset.insurance;
+            }
         }
     </script>
 </body>

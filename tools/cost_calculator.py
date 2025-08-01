@@ -5,6 +5,7 @@ Cost Calculator Tool - Calculates medication costs, copays, and financial impact
 import logging
 from typing import Dict, List, Any, Optional
 from crewai.tools import BaseTool
+from pydantic import BaseModel, Field
 import os
 
 logger = logging.getLogger(__name__)
@@ -20,18 +21,19 @@ class CostCalculatorTool(BaseTool):
     def __init__(self):
         super().__init__()
         
-    def _run(self, medication: str, coverage_info: Dict[str, Any] = None) -> Dict[str, Any]:
+    def _run(self, medication: str) -> Dict[str, Any]:
         """
         Calculate medication cost with insurance coverage
         
         Args:
             medication: Medication name
-            coverage_info: Insurance coverage information
             
         Returns:
             Comprehensive cost analysis
         """
-        return self.calculate_medication_cost(medication, coverage_info or {})
+        # Ensure medication is a string
+        med_name = str(medication)
+        return self.calculate_medication_cost(med_name, {})
         
     def calculate_medication_cost(self, medication: str, coverage_info: Dict[str, Any]) -> Dict[str, Any]:
         """
