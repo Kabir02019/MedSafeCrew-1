@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MedSafe AI - Medication Safety Analysis</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="/crewai_parser.js"></script>
+
     <style>
         .loader {
             border: 4px solid #f3f4f6;
@@ -299,23 +299,9 @@
                     throw new Error('No analysis data received from backend');
                 }
 
-                // Parse CrewAI reports using intelligent parser
-                let structuredData = {};
-                let analysisData = {}; // Initialize analysisData for compatibility
-                try {
-                    // Use the dedicated CrewAI parser
-                    structuredData = parseCrewAIReports(patientSummary, fullAnalysis);
-                    console.log('Structured data generated successfully:', structuredData);
-                } catch (parseError) {
-                    console.warn('Could not process CrewAI analysis data:', parseError);
-                    structuredData = {
-                        interactions: { high_risk: [], moderate_risk: [], minor_risk: [] },
-                        safety: { contraindications: [], warnings: [], allergy_alerts: [] },
-                        alternatives: { recommendations: [] },
-                        coverage: { medications: [] },
-                        costs: { medications: [], total_monthly: 0, total_annual_savings: 0 }
-                    };
-                }
+                // Direct parsing of CrewAI data without external parser
+                let structuredData = parseCrewAIDirectly(patientSummary, fullAnalysis);
+                console.log('Structured data generated successfully:', structuredData);
             
             // Extract sections from the technical report which has more detail
             const interactions = extractSection(fullAnalysis, 'Drug Interactions') || 
