@@ -301,6 +301,7 @@
 
                 // Parse CrewAI reports using intelligent parser
                 let structuredData = {};
+                let analysisData = {}; // Initialize analysisData for compatibility
                 try {
                     // Use the dedicated CrewAI parser
                     structuredData = parseCrewAIReports(patientSummary, fullAnalysis);
