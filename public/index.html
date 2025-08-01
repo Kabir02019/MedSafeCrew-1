@@ -263,7 +263,13 @@
                 }
 
                 const result = await response.json();
-                displayResults(result);
+                console.log('Successfully received result from backend');
+                try {
+                    displayResults(result);
+                } catch (displayError) {
+                    console.error('Error in displayResults:', displayError);
+                    showError('Analysis completed but failed to display results. Check console for details.');
+                }
                 
             } catch (error) {
                 console.error('Error:', error);
@@ -278,13 +284,19 @@
         });
 
         function displayResults(data) {
-            // Use the more comprehensive techReport for detailed analysis
-            const fullAnalysis = data.techReport || data.report || '';
-            const patientSummary = data.report || '';
-            
-            console.log('Backend response data:', data);
-            console.log('Tech Report (full analysis):', fullAnalysis);
-            console.log('Patient Report (summary):', patientSummary);
+            try {
+                // Use the more comprehensive techReport for detailed analysis
+                const fullAnalysis = data.techReport || data.report || '';
+                const patientSummary = data.report || '';
+                
+                console.log('Backend response data:', data);
+                console.log('Tech Report (full analysis):', fullAnalysis);
+                console.log('Patient Report (summary):', patientSummary);
+                
+                // Validate data exists
+                if (!fullAnalysis && !patientSummary) {
+                    throw new Error('No analysis data received from backend');
+                }
             
             // Extract sections from the technical report which has more detail
             const interactions = extractSection(fullAnalysis, 'Drug Interactions') || 
@@ -456,14 +468,19 @@
                 <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mt-6">
                     <h3 class="text-lg font-semibold text-gray-900 mb-4">Complete Analysis Report</h3>
                     <div class="prose max-w-none text-gray-700 bg-gray-50 rounded-lg p-4">
-                        ${formatAnalysisText(analysis)}
+                        ${formatAnalysisText(fullAnalysis)}
                     </div>
                 </div>
             `;
             
-            resultsContent.innerHTML = html;
-            resultsSection.classList.remove('hidden');
-            resultsSection.scrollIntoView({ behavior: 'smooth' });
+                resultsContent.innerHTML = html;
+                resultsSection.classList.remove('hidden');
+                resultsSection.scrollIntoView({ behavior: 'smooth' });
+                
+            } catch (error) {
+                console.error('Error in displayResults function:', error);
+                throw error; // Re-throw to be caught by the outer try-catch
+            }
         }
 
         // Helper function to extract sections from analysis text
