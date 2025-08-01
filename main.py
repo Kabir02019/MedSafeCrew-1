@@ -13,7 +13,7 @@ from typing import Dict, Any
 import os
 
 from models.input import MedicationRequest, MedicationResponse
-from agents.orchestrator import MedSafeOrchestratorAgent
+from agents.simple_analyzer import SimpleAnalyzer
 from utils.memory import MemoryManager
 
 # Configure logging
@@ -38,7 +38,7 @@ app.add_middleware(
 
 # Initialize global components
 memory_manager = MemoryManager()
-orchestrator_agent = MedSafeOrchestratorAgent()
+simple_analyzer = SimpleAnalyzer()
 
 @app.get("/")
 async def root():
@@ -75,30 +75,20 @@ async def analyze_medications(request: MedicationRequest) -> MedicationResponse:
             allergies=request.allergies
         )
         
-        # Run the multi-agent orchestration
-        result = await orchestrator_agent.orchestrate_analysis(
+        # Run the simple medication analysis
+        result = simple_analyzer.analyze_medications(
             medications=request.medications,
-            allergies=request.allergies,
-            session_id=session_id
+            allergies=request.allergies
         )
         
-        # Extract reports from the orchestration result
-        patient_report = result.get("patient_report", "Analysis completed but report generation failed.")
-        technical_report = result.get("technical_report", "Technical analysis completed but detailed report unavailable.")
+        # Extract reports from the simple analyzer result
+        patient_report = result.get("report", "Analysis completed but report generation failed.")
+        technical_report = result.get("techReport", "Technical analysis completed but detailed report unavailable.")
         
         logger.info(f"Analysis completed successfully for session {session_id}")
         
-        return MedicationResponse(
-            status="complete",
-            report=patient_report,
-            techReport=technical_report,
-            session_id=session_id,
-            medications_analyzed=request.medications,
-            interactions_found=len([line for line in patient_report.split('\n') if 'interaction' in line.lower()]),
-            high_risk_interactions=len([line for line in patient_report.split('\n') if 'high' in line.lower() and 'risk' in line.lower()]),
-            alternatives_suggested=len([line for line in patient_report.split('\n') if 'alternative' in line.lower() or 'safer' in line.lower()]),
-            overall_risk_level="MODERATE" if "high" in patient_report.lower() else "LOW"
-        )
+        # Return the structured result directly (it matches MedicationResponse format)
+        return result
         
     except Exception as e:
         logger.error(f"Error during medication analysis: {str(e)}")
