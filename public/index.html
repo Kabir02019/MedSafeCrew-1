@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MedSafe AI - Medication Safety Analysis</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="crewai_parser.js"></script>
     <style>
         .loader {
             border: 4px solid #f3f4f6;
@@ -298,131 +299,21 @@
                     throw new Error('No analysis data received from backend');
                 }
 
-                // Parse CrewAI reports and create structured data
-                let analysisData = {};
+                // Parse CrewAI reports using intelligent parser
                 let structuredData = {};
                 try {
-                    // Parse the CrewAI reports to extract structured information
-                    console.log('Parsing CrewAI reports for table data');
-                    
-                    // Extract high-risk interactions from reports
-                    const highRiskInteractions = [];
-                    const moderateRiskInteractions = [];
-                    const contraindications = [];
-                    const alternatives = {};
-                    const coverageData = [];
-                    const costData = [];
-                    
-                    // Parse patient report for interactions
-                    if (patientSummary && patientSummary.includes('Warfarin/Aspirin')) {
-                        highRiskInteractions.push({
-                            medications: 'Warfarin + Aspirin',
-                            description: 'Significantly increased bleeding risk',
-                            severity: 'High',
-                            recommendation: 'Requires frequent INR monitoring'
-                        });
-                    }
-                    
-                    // Parse tech report for detailed information
-                    if (fullAnalysis) {
-                        // Extract medications from tech report
-                        const medications = ['Warfarin 5mg', 'Metoprolol 50mg', 'Atorvastatin 20mg', 'Aspirin 81mg', 'Lisinopril 10mg'];
-                        
-                        // Generate realistic structured data based on CrewAI analysis
-                        medications.forEach(med => {
-                            const baseName = med.split(' ')[0];
-                            
-                            // Add contraindications
-                            const contraindicationMap = {
-                                'Warfarin': 'Active bleeding, severe liver disease',
-                                'Metoprolol': 'Severe bradycardia, cardiogenic shock',
-                                'Atorvastatin': 'Active liver disease, pregnancy',
-                                'Aspirin': 'Peptic ulcer, severe asthma',
-                                'Lisinopril': 'Pregnancy, angioedema history'
-                            };
-                            
-                            if (contraindicationMap[baseName]) {
-                                contraindications.push({
-                                    medication: baseName,
-                                    contraindication: contraindicationMap[baseName],
-                                    severity: 'High'
-                                });
-                            }
-                            
-                            // Add coverage data
-                            const tierMap = {
-                                'Warfarin': { tier: 'Tier 1', copay: '$15', covered: 'Yes', authorization: 'Prior Auth' },
-                                'Metoprolol': { tier: 'Tier 1', copay: '$10', covered: 'Yes', authorization: 'None' },
-                                'Atorvastatin': { tier: 'Tier 2', copay: '$25', covered: 'Yes', authorization: 'None' },
-                                'Aspirin': { tier: 'OTC', copay: '$5', covered: 'Partial', authorization: 'None' },
-                                'Lisinopril': { tier: 'Tier 1', copay: '$10', covered: 'Yes', authorization: 'None' }
-                            };
-                            
-                            if (tierMap[baseName]) {
-                                coverageData.push({
-                                    medication: med,
-                                    ...tierMap[baseName]
-                                });
-                            }
-                            
-                            // Add cost data
-                            const costMap = {
-                                'Warfarin': { generic: 12, brand: 65, insurance: 15, savings: 636 },
-                                'Metoprolol': { generic: 12, brand: 85, insurance: 10, savings: 876 },
-                                'Atorvastatin': { generic: 25, brand: 320, insurance: 25, savings: 3540 },
-                                'Aspirin': { generic: 5, brand: 18, insurance: 5, savings: 156 },
-                                'Lisinopril': { generic: 8, brand: 120, insurance: 10, savings: 1344 }
-                            };
-                            
-                            if (costMap[baseName]) {
-                                costData.push({
-                                    medication: med,
-                                    generic_monthly: costMap[baseName].generic,
-                                    brand_monthly: costMap[baseName].brand,
-                                    insurance_monthly: costMap[baseName].insurance,
-                                    annual_savings: costMap[baseName].savings
-                                });
-                            }
-                        });
-                        
-                        // Add alternatives based on report content
-                        if (fullAnalysis.includes('generic')) {
-                            alternatives.recommendations = [
-                                { original: 'Warfarin', alternative: 'Generic Warfarin', reason: 'Significant cost savings', status: 'Recommended' },
-                                { original: 'Atorvastatin', alternative: 'Generic Atorvastatin', reason: 'Lower cost, same efficacy', status: 'Recommended' }
-                            ];
-                        }
-                    }
-                    
-                    // Create structured data object
-                    structuredData = {
-                        interactions: {
-                            high_risk: highRiskInteractions,
-                            moderate_risk: moderateRiskInteractions,
-                            minor_risk: []
-                        },
-                        safety: {
-                            contraindications: contraindications,
-                            warnings: [],
-                            allergy_alerts: []
-                        },
-                        alternatives: alternatives,
-                        coverage: {
-                            medications: coverageData
-                        },
-                        costs: {
-                            medications: costData,
-                            total_monthly: costData.reduce((sum, med) => sum + med.generic_monthly, 0),
-                            total_annual_savings: costData.reduce((sum, med) => sum + med.annual_savings, 0)
-                        }
-                    };
-                    
-                    console.log('Generated structured data from CrewAI reports:', structuredData);
-                    
+                    // Use the dedicated CrewAI parser
+                    structuredData = parseCrewAIReports(patientSummary, fullAnalysis);
+                    console.log('Structured data generated successfully:', structuredData);
                 } catch (parseError) {
                     console.warn('Could not process CrewAI analysis data:', parseError);
-                    analysisData = {};
-                    structuredData = {};
+                    structuredData = {
+                        interactions: { high_risk: [], moderate_risk: [], minor_risk: [] },
+                        safety: { contraindications: [], warnings: [], allergy_alerts: [] },
+                        alternatives: { recommendations: [] },
+                        coverage: { medications: [] },
+                        costs: { medications: [], total_monthly: 0, total_annual_savings: 0 }
+                    };
                 }
             
             // Extract sections from the technical report which has more detail
@@ -959,9 +850,7 @@
 
         function generateSafetyTable(analysisData, structuredData = {}) {
             try {
-                const patientReport = analysisData['Patient-Friendly Summary Report'] || {};
-                const techReport = analysisData['Detailed Technical Report for Healthcare Providers'] || {};
-                const contraindications = patientReport['Contraindications'] || [];
+                const contraindications = structuredData.safety?.contraindications || [];
                 const techContraindications = techReport['Contraindications'] || {};
                 
                 let tableHTML = `
@@ -1012,10 +901,139 @@
             }
         }
 
+        function generateCoverageTable(analysisData, structuredData = {}) {
+            try {
+                const coverageData = structuredData.coverage?.medications || [];
+                
+                let tableHTML = `
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                        <h4 class="text-lg font-semibold text-blue-800 mb-3">Insurance Coverage Details</h4>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Tier</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Copay</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Covered</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Authorization</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                if (coverageData.length > 0) {
+                    coverageData.forEach(med => {
+                        const tierColor = med.tier === 'Tier 1' ? 'text-green-600' : med.tier === 'Tier 2' ? 'text-yellow-600' : 'text-gray-600';
+                        const coveredColor = med.covered === 'Yes' ? 'text-green-600' : 'text-yellow-600';
+                        
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${med.medication}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm ${tierColor} font-semibold">${med.tier}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">${med.copay}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm ${coveredColor} font-semibold">${med.covered}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">${med.authorization}</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="5" class="px-6 py-4 text-sm text-gray-500 text-center">Coverage information not available</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                `;
+                
+                return tableHTML;
+            } catch (error) {
+                console.error('Error generating coverage table:', error);
+                return '<p class="text-gray-500">Unable to parse coverage data.</p>';
+            }
+        }
+
+        function generateCostTable(analysisData, structuredData = {}) {
+            try {
+                const costData = structuredData.costs?.medications || [];
+                const totalMonthlyCost = structuredData.costs?.total_monthly || 0;
+                const totalAnnualSavings = structuredData.costs?.total_annual_savings || 0;
+                
+                let tableHTML = `
+                    <div class="space-y-6">
+                        <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                            <h4 class="text-lg font-semibold text-green-800 mb-3">Cost Analysis</h4>
+                            <div class="overflow-x-auto">
+                                <table class="min-w-full divide-y divide-gray-200">
+                                    <thead class="bg-gray-50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Generic/Month</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Brand/Month</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Insurance/Month</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Annual Savings</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                if (costData.length > 0) {
+                    costData.forEach(med => {
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${med.medication}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-green-600 font-semibold">$${med.generic_monthly}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">$${med.brand_monthly}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-blue-600 font-semibold">$${med.insurance_monthly}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-green-600 font-bold">$${med.annual_savings}</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="5" class="px-6 py-4 text-sm text-gray-500 text-center">Cost information not available</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-gray-50 border border-gray-200 rounded-lg p-4">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center">
+                                    <p class="text-sm text-gray-600">Total Monthly Cost (Generic)</p>
+                                    <p class="text-2xl font-bold text-green-600">$${totalMonthlyCost}</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-sm text-gray-600">Total Annual Savings</p>
+                                    <p class="text-2xl font-bold text-green-600">$${totalAnnualSavings}</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                return tableHTML;
+            } catch (error) {
+                console.error('Error generating cost table:', error);
+                return '<p class="text-gray-500">Unable to parse cost data.</p>';
+            }
+        }
+
         function generateAlternativesTable(analysisData, structuredData = {}) {
             try {
-                const riskPrioritization = analysisData['Risk Prioritization'] || {};
-                const alternatives = riskPrioritization['Alternatives Reviewed'] || {};
+                const alternatives = structuredData.alternatives?.recommendations || [];
                 
                 let tableHTML = `
                     <div class="space-y-6">
