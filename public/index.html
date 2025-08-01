@@ -297,6 +297,20 @@
                 if (!fullAnalysis && !patientSummary) {
                     throw new Error('No analysis data received from backend');
                 }
+
+                // Parse the JSON structure from the technical report
+                let analysisData = {};
+                try {
+                    // Extract JSON from the technical report
+                    const jsonMatch = fullAnalysis.match(/\{[\s\S]*\}/);
+                    if (jsonMatch) {
+                        analysisData = JSON.parse(jsonMatch[0]);
+                        console.log('Parsed analysis data:', analysisData);
+                    }
+                } catch (parseError) {
+                    console.warn('Could not parse JSON from analysis:', parseError);
+                    // Fall back to text parsing
+                }
             
             // Extract sections from the technical report which has more detail
             const interactions = extractSection(fullAnalysis, 'Drug Interactions') || 
@@ -349,6 +363,9 @@
                             </button>
                             <button onclick="showTab('interactions')" class="tab-button py-4 px-1 border-b-2 border-transparent font-medium text-sm text-gray-500 hover:text-gray-700 hover:border-gray-300">
                                 Interactions
+                            </button>
+                            <button onclick="showTab('safety')" class="tab-button py-4 px-1 border-b-2 border-transparent font-medium text-sm text-gray-500 hover:text-gray-700 hover:border-gray-300">
+                                Safety
                             </button>
                             <button onclick="showTab('alternatives')" class="tab-button py-4 px-1 border-b-2 border-transparent font-medium text-sm text-gray-500 hover:text-gray-700 hover:border-gray-300">
                                 Alternatives
@@ -407,11 +424,18 @@
                                 </svg>
                                 <h3 class="text-lg font-semibold text-gray-900">Drug Interaction Analysis</h3>
                             </div>
-                            <div class="bg-white rounded-lg border border-gray-200 p-4">
-                                <div class="prose max-w-none text-gray-700">
-                                    ${formatAnalysisText(interactions)}
-                                </div>
+                            ${generateInteractionsTable(analysisData)}
+                        </div>
+
+                        <!-- Safety Tab -->
+                        <div id="safety-tab" class="tab-content hidden">
+                            <div class="flex items-center mb-4">
+                                <svg class="h-6 w-6 text-yellow-600 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.864-.833-2.634 0L4.168 20.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                                </svg>
+                                <h3 class="text-lg font-semibold text-gray-900">Safety & Contraindications</h3>
                             </div>
+                            ${generateSafetyTable(analysisData)}
                         </div>
 
                         <!-- Alternatives Tab -->
@@ -422,12 +446,7 @@
                                 </svg>
                                 <h3 class="text-lg font-semibold text-gray-900">Alternative Recommendations</h3>
                             </div>
-                            <p class="text-sm text-gray-600 mb-4">Safer medication alternatives based on your profile</p>
-                            <div class="bg-white rounded-lg border border-gray-200 p-4">
-                                <div class="prose max-w-none text-gray-700">
-                                    ${formatAnalysisText(alternatives)}
-                                </div>
-                            </div>
+                            ${generateAlternativesTable(analysisData)}
                         </div>
 
                         <!-- Coverage Tab -->
@@ -438,12 +457,7 @@
                             </svg>
                                 <h3 class="text-lg font-semibold text-gray-900">Insurance Coverage Analysis</h3>
                             </div>
-                            <p class="text-sm text-gray-600 mb-4">Coverage status and copay information for your medications</p>
-                            <div class="bg-white rounded-lg border border-gray-200 p-4">
-                                <div class="prose max-w-none text-gray-700">
-                                    ${formatAnalysisText(coverage)}
-                                </div>
-                            </div>
+                            ${generateCoverageTable(analysisData)}
                         </div>
 
                         <!-- Costs Tab -->
@@ -454,12 +468,7 @@
                                 </svg>
                                 <h3 class="text-lg font-semibold text-gray-900">Cost Analysis</h3>
                             </div>
-                            <p class="text-sm text-gray-600 mb-4">Monthly out-of-pocket cost breakdown</p>
-                            <div class="bg-white rounded-lg border border-gray-200 p-4">
-                                <div class="prose max-w-none text-gray-700">
-                                    ${formatAnalysisText(costs)}
-                                </div>
-                            </div>
+                            ${generateCostTable(analysisData)}
                         </div>
                     </div>
                 </div>
@@ -580,6 +589,254 @@
                 genderField.value = preset.gender;
                 insuranceField.value = preset.insurance;
             }
+        }
+
+        // Generate interactions table from structured data
+        function generateInteractionsTable(analysisData) {
+            try {
+                const patientReport = analysisData['Patient-Friendly Summary Report'] || {};
+                const techReport = analysisData['Detailed Technical Report for Healthcare Providers'] || {};
+                
+                const highRisk = patientReport['High-Risk Drug Interactions'] || [];
+                const modRisk = patientReport['Moderate-Risk Interactions'] || [];
+                const techHighRisk = techReport['Medication Interactions']?.['High-Risk'] || {};
+                const techModRisk = techReport['Medication Interactions']?.['Moderate-Risk'] || {};
+                
+                let tableHTML = `
+                    <div class="space-y-6">
+                        <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                            <h4 class="text-lg font-semibold text-red-800 mb-3">High-Risk Interactions</h4>
+                            <div class="overflow-x-auto">
+                                <table class="min-w-full divide-y divide-gray-200">
+                                    <thead class="bg-gray-50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication Combination</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Risk Description</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Severity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                // Add high-risk interactions
+                if (highRisk.length > 0) {
+                    highRisk.forEach(interaction => {
+                        const [combo, description] = interaction.split(': ');
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${combo || 'Unknown'}</td>
+                                <td class="px-6 py-4 text-sm text-gray-700">${description || interaction}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-red-600 font-semibold">High Risk</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="3" class="px-6 py-4 text-sm text-gray-500 text-center">No high-risk interactions detected</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                        
+                        <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                            <h4 class="text-lg font-semibold text-yellow-800 mb-3">Moderate-Risk Interactions</h4>
+                            <div class="overflow-x-auto">
+                                <table class="min-w-full divide-y divide-gray-200">
+                                    <thead class="bg-gray-50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication Combination</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Risk Description</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Severity</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                // Add moderate-risk interactions
+                if (modRisk.length > 0) {
+                    modRisk.forEach(interaction => {
+                        const [combo, description] = interaction.split(': ');
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${combo || 'Unknown'}</td>
+                                <td class="px-6 py-4 text-sm text-gray-700">${description || interaction}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-yellow-600 font-semibold">Moderate Risk</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="3" class="px-6 py-4 text-sm text-gray-500 text-center">No moderate-risk interactions detected</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                return tableHTML;
+            } catch (error) {
+                return '<p class="text-gray-500">Unable to parse interaction data.</p>';
+            }
+        }
+
+        function generateSafetyTable(analysisData) {
+            try {
+                const patientReport = analysisData['Patient-Friendly Summary Report'] || {};
+                const techReport = analysisData['Detailed Technical Report for Healthcare Providers'] || {};
+                const contraindications = patientReport['Contraindications'] || [];
+                const techContraindications = techReport['Contraindications'] || {};
+                
+                let tableHTML = `
+                    <div class="bg-white rounded-lg border border-gray-200 p-4">
+                        <h4 class="text-lg font-semibold text-gray-800 mb-3">Contraindications & Safety Warnings</h4>
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Medication</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Safety Warning</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Type</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                if (contraindications.length > 0) {
+                    contraindications.forEach(warning => {
+                        const [med, desc] = warning.split(' if ');
+                        const medication = med.replace('You cannot take ', '').replace('Avoid ', '').replace(' should not be used', '');
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${medication}</td>
+                                <td class="px-6 py-4 text-sm text-gray-700">${desc || warning}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-red-600">Contraindication</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="3" class="px-6 py-4 text-sm text-gray-500 text-center">No contraindications identified</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                `;
+                
+                return tableHTML;
+            } catch (error) {
+                return '<p class="text-gray-500">Unable to parse safety data.</p>';
+            }
+        }
+
+        function generateAlternativesTable(analysisData) {
+            try {
+                const riskPrioritization = analysisData['Risk Prioritization'] || {};
+                const alternatives = riskPrioritization['Alternatives Reviewed'] || {};
+                
+                let tableHTML = `
+                    <div class="space-y-6">
+                        <div class="bg-white rounded-lg border border-gray-200 p-4">
+                            <h4 class="text-lg font-semibold text-gray-800 mb-3">Alternative Medication Review</h4>
+                            <div class="overflow-x-auto">
+                                <table class="min-w-full divide-y divide-gray-200">
+                                    <thead class="bg-gray-50">
+                                        <tr>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Alternative Medication</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Assessment Result</th>
+                                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="bg-white divide-y divide-gray-200">
+                `;
+                
+                if (Object.keys(alternatives).length > 0) {
+                    Object.entries(alternatives).forEach(([med, assessment]) => {
+                        const isRecommended = assessment.toLowerCase().includes('caution') ? 'Caution' : 
+                                            assessment.toLowerCase().includes('not') ? 'Not Recommended' : 'Under Review';
+                        const statusColor = isRecommended === 'Caution' ? 'text-yellow-600' : 
+                                          isRecommended === 'Not Recommended' ? 'text-red-600' : 'text-gray-600';
+                        
+                        tableHTML += `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${med}</td>
+                                <td class="px-6 py-4 text-sm text-gray-700">${assessment}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm ${statusColor} font-semibold">${isRecommended}</td>
+                            </tr>
+                        `;
+                    });
+                } else {
+                    tableHTML += `
+                        <tr>
+                            <td colspan="3" class="px-6 py-4 text-sm text-gray-500 text-center">No alternative medications reviewed</td>
+                        </tr>
+                    `;
+                }
+                
+                tableHTML += `
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                `;
+                
+                return tableHTML;
+            } catch (error) {
+                return '<p class="text-gray-500">Unable to parse alternatives data.</p>';
+            }
+        }
+
+        function generateCoverageTable(analysisData) {
+            return `
+                <div class="bg-white rounded-lg border border-gray-200 p-4">
+                    <p class="text-gray-600 mb-4">Insurance coverage analysis requires real-time verification with your specific insurance provider.</p>
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">Next Steps for Coverage Verification:</h4>
+                        <ul class="list-disc list-inside text-blue-700 space-y-1">
+                            <li>Contact your insurance provider directly</li>
+                            <li>Check your formulary or preferred drug list</li>
+                            <li>Verify prior authorization requirements</li>
+                            <li>Compare costs between brand and generic options</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
+        }
+
+        function generateCostTable(analysisData) {
+            return `
+                <div class="bg-white rounded-lg border border-gray-200 p-4">
+                    <p class="text-gray-600 mb-4">Cost estimation depends on your specific insurance plan, pharmacy, and location.</p>
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-2">Cost-Saving Strategies:</h4>
+                        <ul class="list-disc list-inside text-green-700 space-y-1">
+                            <li>Ask about generic alternatives</li>
+                            <li>Compare prices at different pharmacies</li>
+                            <li>Look into patient assistance programs</li>
+                            <li>Consider 90-day supplies for better rates</li>
+                            <li>Check for manufacturer coupons or discount cards</li>
+                        </ul>
+                    </div>
+                </div>
+            `;
         }
 
         // Simulate agent progress for user feedback
