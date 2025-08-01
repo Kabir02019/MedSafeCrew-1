@@ -11,11 +11,10 @@ export default defineConfig({
   },
   server: {
     host: '0.0.0.0',
-    port: 5000,
-    strictPort: true,
-    allowedHosts: 'all',
-    hmr: {
-      port: 5001
-    }
+    port: 3000,
+    allowedHosts: 'all'
+  },
+  define: {
+    global: 'globalThis',
   }
 })
