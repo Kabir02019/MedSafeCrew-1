@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { MedicationRequest, MedicationResponse } from '@/types/api'
+import { Button } from './ui/button'
+import { Input } from './ui/input'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/card'
+import { MedicationRequest, MedicationResponse } from '../types/api'
 import { Plus, X, Loader2, Pill, AlertTriangle } from 'lucide-react'
 
 interface MedicationFormProps {

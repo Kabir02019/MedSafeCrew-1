@@ -1,9 +1,9 @@
 import React, { useState } from 'react'
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
-import { MedicationForm } from '@/components/MedicationForm'
-import { AnalysisResults } from '@/components/AnalysisResults'
-import { MedicationResponse } from '@/types/api'
+import { Tabs, TabsContent, TabsList, TabsTrigger } from './components/ui/tabs'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './components/ui/card'
+import { MedicationForm } from './components/MedicationForm'
+import { AnalysisResults } from './components/AnalysisResults'
+import { MedicationResponse } from './types/api'
 import { Shield, Heart, DollarSign, AlertTriangle } from 'lucide-react'
 
 function App() {
