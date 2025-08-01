@@ -1,0 +1,110 @@
+✅ 1. Choose ONE Platform
+ CrewAI (Python, role-based agents)
+or
+
+ n8n (Visual no-code/low-code workflows)
+
+✅ 2. Choose ONE Application Domain
+ Research Assistant
+
+ Personal Productivity
+
+ Content Creation
+
+ Data Analysis
+
+ Customer Support
+
+✅ 3. Implement These System Components
+🔁 Controller Agent (Main Brain)
+ Orchestrates agent workflow
+
+ Delegates tasks based on logic
+
+ Handles errors and fallback
+
+ Communicates with agents
+
+🧠 Specialized Agents (At least 2)
+ Each agent has a specific role + success criteria
+
+ Uses memory to stay context-aware
+
+ Well-prompted for role behavior
+
+🛠️ Built-in Tools (At least 3)
+ 1x Web search / Data retrieval
+
+ 1x Data processing / transformation
+
+ 1x Communication / output formatting
+
+ Correct parameters + error handling
+
+🧰 Custom Tool (Build 1 Yourself)
+ Original tool that improves the system
+
+ Input validation + error handling
+
+ Document purpose, input/output, and limits
+
+ Show how it makes your system better
+
+✅ 4. Implement Orchestration Logic
+ Choose a task execution model: Sequential / Parallel / Hierarchical
+
+ Feedback loops for agent improvement
+
+ Manage memory across interactions
+
+✅ 5. Create the Following Deliverables
+🗃️ Code + Files
+ Full codebase with clear comments
+
+ README.md with setup instructions
+
+ requirements.txt (if using Python)
+
+📄 Technical Report (PDF)
+Include:
+
+ System architecture diagram
+
+ Agent roles + responsibilities
+
+ Built-in tool use and integration
+
+ Custom tool explanation
+
+ Key challenges + solutions
+
+ System performance + limitations
+
+📹 5-Minute Demo Video
+ Show working system
+
+ Explain agent roles
+
+ Show custom tool in action
+
+ Explain what’s unique in your design
+
+📊 Evaluation Report
+ Test cases
+
+ Metrics (accuracy, speed, reliability)
+
+ Agent behavior analysis
+
+ Improvement suggestions
+
+✅ 6. Evaluation Criteria Breakdown
+Here’s how you’ll be graded (out of 100):
+
+40 pts: Technical implementation (controller, agents, tools)
+
+30 pts: System performance (functionality, robustness, UX)
+
+20 pts: Documentation & presentation
+
+10 pts: Quality vs peers (real-world value, innovation)

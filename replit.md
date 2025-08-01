@@ -1,12 +1,14 @@
-# MedSafe AI - Medication & Insurance Safety System
+# MedSafe AI - CrewAI University Assignment
 
 ## Overview
 
-MedSafe AI is a comprehensive medication safety system built with FastAPI backend and CrewAI multi-agent orchestration. The system analyzes medication lists for drug interactions, recommends safer alternatives, checks insurance coverage, estimates costs, and generates detailed reports. It features a multi-agent architecture where specialized AI agents collaborate to provide comprehensive medication safety analysis.
+MedSafe AI is a comprehensive medication safety system built with CrewAI multi-agent orchestration for university assignment. The system uses role-based agents to analyze medication lists for drug interactions, recommend safer alternatives, check insurance coverage, and generate detailed reports. This demonstrates advanced multi-agent collaboration with proper CrewAI implementation as required by assignment specifications.
 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Assignment Requirement: Must use CrewAI agents, not simplified analyzers
+Focus: Working CrewAI implementation with proper agent orchestration
 
 ## System Architecture
 

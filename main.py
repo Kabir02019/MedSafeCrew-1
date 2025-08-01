@@ -13,7 +13,7 @@ from typing import Dict, Any
 import os
 
 from models.input import MedicationRequest, MedicationResponse
-from agents.simple_analyzer import SimpleAnalyzer
+from agents.orchestrator import MedSafeOrchestratorAgent
 from utils.memory import MemoryManager
 
 # Configure logging
@@ -38,7 +38,7 @@ app.add_middleware(
 
 # Initialize global components
 memory_manager = MemoryManager()
-simple_analyzer = SimpleAnalyzer()
+orchestrator_agent = MedSafeOrchestratorAgent()
 
 @app.get("/")
 async def root():
