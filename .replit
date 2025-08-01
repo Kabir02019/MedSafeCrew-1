@@ -16,6 +16,10 @@ author = "agent"
 task = "workflow.run"
 args = "MedSafe AI Backend"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Frontend"
+
 [[workflows.workflow]]
 name = "MedSafe AI Backend"
 author = "agent"
@@ -23,6 +27,15 @@ author = "agent"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "pip install fastapi uvicorn pydantic crewai && python main.py"
+waitForPort = 5000
+
+[[workflows.workflow]]
+name = "Frontend"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "npx vite --port 5000 --host 0.0.0.0"
 waitForPort = 5000
 
 [[ports]]
