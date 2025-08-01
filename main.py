@@ -13,7 +13,7 @@ from typing import Dict, Any
 import os
 
 from models.input import MedicationRequest, MedicationResponse
-from agents.orchestrator import MedSafeOrchestratorAgent
+from crew_ai_system import crew_orchestrator
 from utils.memory import MemoryManager
 
 # Configure logging
@@ -38,7 +38,6 @@ app.add_middleware(
 
 # Initialize global components
 memory_manager = MemoryManager()
-orchestrator_agent = MedSafeOrchestratorAgent()
 
 @app.get("/")
 async def root():
@@ -75,21 +74,30 @@ async def analyze_medications(request: MedicationRequest) -> MedicationResponse:
             allergies=request.allergies
         )
         
-        # Run the simple medication analysis
-        result = simple_analyzer.analyze_medications(
+        # Run CrewAI medication analysis
+        result = crew_orchestrator.analyze_medications(
             medications=request.medications,
             allergies=request.allergies
         )
         
-        # Extract reports from the simple analyzer result
+        # Process CrewAI result and format response
         patient_report = result.get("report", "Analysis completed but report generation failed.")
         technical_report = result.get("techReport", "Technical analysis completed but detailed report unavailable.")
         
-        logger.info(f"Analysis completed successfully for session {session_id}")
+        logger.info(f"CrewAI analysis completed successfully for session {session_id}")
         
-        # Add session_id to the result before returning
-        result["session_id"] = session_id
-        return result
+        # Create proper response format
+        response = {
+            "status": result.get("status", "complete"),
+            "report": patient_report,
+            "techReport": technical_report,
+            "session_id": session_id,
+            "medications_analyzed": request.medications,
+            "crew_execution": result.get("crew_execution", "unknown"),
+            "agents_used": result.get("agents_used", [])
+        }
+        
+        return response
         
     except Exception as e:
         logger.error(f"Error during medication analysis: {str(e)}")
