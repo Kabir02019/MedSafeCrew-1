@@ -87,7 +87,8 @@ async def analyze_medications(request: MedicationRequest) -> MedicationResponse:
         
         logger.info(f"Analysis completed successfully for session {session_id}")
         
-        # Return the structured result directly (it matches MedicationResponse format)
+        # Add session_id to the result before returning
+        result["session_id"] = session_id
         return result
         
     except Exception as e:

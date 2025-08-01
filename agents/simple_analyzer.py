@@ -48,10 +48,22 @@ class SimpleAnalyzer:
             patient_report = self._create_patient_report(interactions_data, safety_data, alternatives_data)
             technical_report = self._create_technical_report(interactions_data, safety_data, alternatives_data, coverage_data, cost_data)
             
+            # Calculate summary statistics
+            interactions_count = len(interactions_data.get("high_risk", [])) + len(interactions_data.get("moderate_risk", []))
+            high_risk_count = len(interactions_data.get("high_risk", []))
+            alternatives_count = len(alternatives_data.get("recommendations", []))
+            
             return {
                 "status": "complete",
                 "report": patient_report,
                 "techReport": technical_report,
+                "medications_analyzed": medications,
+                "interactions_found": interactions_count,
+                "high_risk_interactions": high_risk_count,
+                "alternatives_suggested": alternatives_count,
+                "overall_risk_level": "HIGH" if high_risk_count > 0 else "MODERATE" if interactions_count > 0 else "LOW",
+                "estimated_monthly_cost": cost_data.get("total_monthly", 0),
+                "potential_monthly_savings": cost_data.get("total_annual_savings", 0) / 12 if cost_data.get("total_annual_savings", 0) > 0 else 0,
                 "structured_data": {
                     "interactions": interactions_data,
                     "safety": safety_data,
@@ -65,9 +77,16 @@ class SimpleAnalyzer:
             logger.error(f"Error in medication analysis: {str(e)}")
             return {
                 "status": "error",
-                "error": str(e),
+                "session_id": "error",
                 "report": "Analysis failed",
-                "techReport": f"Technical analysis failed: {str(e)}"
+                "techReport": f"Technical analysis failed: {str(e)}",
+                "structured_data": {
+                    "interactions": {"high_risk": [], "moderate_risk": [], "minor_risk": []},
+                    "safety": {"contraindications": [], "warnings": [], "allergy_alerts": []},
+                    "alternatives": {"recommendations": []},
+                    "coverage": {"medications": []},
+                    "costs": {"medications": [], "total_monthly": 0, "total_annual_savings": 0}
+                }
             }
     
     def _analyze_interactions(self, medications: List[str]) -> Dict[str, Any]:

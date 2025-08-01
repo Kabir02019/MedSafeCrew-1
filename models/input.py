@@ -202,6 +202,11 @@ class MedicationResponse(BaseModel):
         le=100
     )
     
+    structured_data: Optional[Dict[str, Any]] = Field(
+        default=None,
+        description="Structured data for frontend table generation"
+    )
+    
     warnings: Optional[List[str]] = Field(
         default=[],
         description="Analysis warnings or limitations"
