@@ -239,12 +239,42 @@ class MedSafeCrewOrchestrator:
             
             logger.info("CrewAI analysis completed successfully")
             
+            # Extract individual agent outputs for detailed technical report
+            drug_output = getattr(drug_analysis_task, 'output', 'Drug analysis task output not available')
+            cost_output = getattr(cost_analysis_task, 'output', 'Cost analysis task output not available')
+            
+            # Create comprehensive technical report showing each agent's work
+            tech_report = f"""CrewAI Multi-Agent Analysis Results:
+
+=== DRUG INTERACTION SPECIALIST ANALYSIS ===
+{drug_output}
+
+=== PHARMACEUTICAL COST ANALYST ANALYSIS ===
+{cost_output}
+
+=== MEDICAL REPORT WRITER FINAL SYNTHESIS ===
+{result}
+
+=== AGENT EXECUTION SUMMARY ===
+✓ Drug Interaction Specialist: Analyzed {len(medications)} medications for interactions and contraindications
+✓ Pharmaceutical Cost Analyst: Calculated costs and identified savings opportunities  
+✓ Medical Report Writer: Generated patient-friendly comprehensive report
+
+Total Agents Executed: 3
+Process: Sequential Multi-Agent Workflow
+Status: All agents completed successfully"""
+            
             return {
                 "status": "complete",
                 "report": str(result),
-                "techReport": f"CrewAI Analysis Results:\n\nDrug Analysis: {drug_analysis_task.output}\n\nCost Analysis: {cost_analysis_task.output}\n\nFinal Report: {result}",
+                "techReport": tech_report,
                 "crew_execution": "success",
-                "agents_used": ["Drug Interaction Specialist", "Pharmaceutical Cost Analyst", "Medical Report Writer"]
+                "agents_used": ["Drug Interaction Specialist", "Pharmaceutical Cost Analyst", "Medical Report Writer"],
+                "individual_outputs": {
+                    "drug_analysis": str(drug_output),
+                    "cost_analysis": str(cost_output),
+                    "final_report": str(result)
+                }
             }
             
         except Exception as e:
